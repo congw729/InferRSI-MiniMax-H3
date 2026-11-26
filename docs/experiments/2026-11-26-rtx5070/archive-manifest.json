@@ -1,0 +1,194 @@
+{
+  "schema": "h3-result-publication-manifest/v1",
+  "scope": "Exact copies of existing reviewed observations and generated media; no model execution or new performance acceptance.",
+  "canonical_notes_revision": "7dcf0446f44000b664d79165cc2b74d13ee3fda4",
+  "source_bytes_note": "SHA256 covers the actual copied local bytes; source repository normalization may differ.",
+  "quality": "INCONCLUSIVE",
+  "performance": "INCONCLUSIVE",
+  "files": [
+    {
+      "path": "docs/experiments/2026-11-26-rtx5070/evidence/novel-dog-video-progress-v1.json",
+      "bytes": 26617,
+      "sha256": "03bb7325db5df9ebfa514d81c1440cbf12f537cb1c85c4a90703eee8d60b5ae2",
+      "source": "notes/2026-11-26-fresh-turbo-evidence/novel-dog-video-progress-v1.json",
+      "source_kind": "canonical_publication_snapshot",
+      "copy": "exact_bytes"
+    },
+    {
+      "path": "docs/experiments/2026-11-26-rtx5070/evidence/novel-dog-media-v1.json",
+      "bytes": 11079,
+      "sha256": "300b708c57365924dad4d8d5aa22ebc1ccb922286dce72fd7d2054cd56852e45",
+      "source": "notes/2026-11-26-fresh-turbo-evidence/novel-dog-media-v1.json",
+      "source_kind": "canonical_publication_snapshot",
+      "copy": "exact_bytes"
+    },
+    {
+      "path": "docs/experiments/2026-11-26-rtx5070/evidence/novel-dog-static-review-v1.json",
+      "bytes": 1690,
+      "sha256": "376bc17c6a3e9e9164c9a3ed603f4ba17af304a0f08fbb5546053da9a9ae521f",
+      "source": "notes/2026-11-26-fresh-turbo-evidence/novel-dog-static-review-v1.json",
+      "source_kind": "canonical_publication_snapshot",
+      "copy": "exact_bytes"
+    },
+    {
+      "path": "docs/experiments/2026-11-26-rtx5070/evidence/int8-bypass-progress-v1.json",
+      "bytes": 6506,
+      "sha256": "b56795ca7b07139238357b41f82a260e1cf66695372a7f30d18c3fd765446a36",
+      "source": "notes/2026-11-26-fresh-turbo-evidence/int8-bypass-progress-v1.json",
+      "source_kind": "canonical_publication_snapshot",
+      "copy": "exact_bytes"
+    },
+    {
+      "path": "docs/experiments/2026-11-26-rtx5070/evidence/int8-bypass-summary-v1.json",
+      "bytes": 2515,
+      "sha256": "6ff5f02407439438275ca2d12e14e128bcb65247e08179fcbc48e356f77cb6bb",
+      "source": "notes/2026-11-26-fresh-turbo-evidence/int8-bypass-summary-v1.json",
+      "source_kind": "canonical_publication_snapshot",
+      "copy": "exact_bytes"
+    },
+    {
+      "path": "docs/experiments/2026-11-26-rtx5070/evidence/int8-bypass-media-v1.json",
+      "bytes": 7778,
+      "sha256": "635dc47b927782ed2388ba82bad63c47870a10c7250a44fab263543ec3a47fba",
+      "source": "notes/2026-11-26-fresh-turbo-evidence/int8-bypass-media-v1.json",
+      "source_kind": "canonical_publication_snapshot",
+      "copy": "exact_bytes"
+    },
+    {
+      "path": "docs/experiments/2026-11-26-rtx5070/evidence/int8-bypass-static-review-v1.json",
+      "bytes": 2781,
+      "sha256": "2ebc2242546808ca43f0616d8be9536e5ca952c02ade0b6439bc234e520f41ce",
+      "source": "notes/2026-11-26-fresh-turbo-evidence/int8-bypass-static-review-v1.json",
+      "source_kind": "canonical_publication_snapshot",
+      "copy": "exact_bytes"
+    },
+    {
+      "path": "docs/experiments/2026-11-26-rtx5070/evidence/int8-bypass-route-review-v1.json",
+      "bytes": 3530,
+      "sha256": "670cdc184cd08514dce05b43cf6b00d7f5dc7bd0398fbac19e34b5aa3cff05fb",
+      "source": "notes/2026-11-26-fresh-turbo-evidence/int8-bypass-route-review-v1.json",
+      "source_kind": "canonical_publication_snapshot",
+      "copy": "exact_bytes"
+    },
+    {
+      "path": "docs/experiments/2026-11-26-rtx5070/evidence/int8-bypass-executor-v1.json",
+      "bytes": 1376,
+      "sha256": "410da5461ffdf1d02ab36a7981d6053860b4828b839793aa25c79807e7725fd5",
+      "source": "notes/2026-11-26-fresh-turbo-evidence/int8-bypass-executor-v1.json",
+      "source_kind": "canonical_publication_snapshot",
+      "copy": "exact_bytes"
+    },
+    {
+      "path": "docs/experiments/2026-11-26-rtx5070/evidence/reserve-screen-summary-v1.json",
+      "bytes": 3198,
+      "sha256": "9f534605dac12a4d8b93108219e3bceee68a299aa35e36f0b4edf19309a52c10",
+      "source": "notes/2026-11-26-fresh-turbo-evidence/reserve-screen-summary-v1.json",
+      "source_kind": "canonical_publication_snapshot",
+      "copy": "exact_bytes"
+    },
+    {
+      "path": "docs/experiments/2026-11-26-rtx5070/evidence/reserve-media-exact-v1.json",
+      "bytes": 7155,
+      "sha256": "6497661122adfa0aa96df628168e77e8553bede0c8a31266622ffdf5a46db8a3",
+      "source": "notes/2026-11-26-fresh-turbo-evidence/reserve-media-exact-v1.json",
+      "source_kind": "canonical_publication_snapshot",
+      "copy": "exact_bytes"
+    },
+    {
+      "path": "docs/experiments/2026-11-26-rtx5070/evidence/official-reserve-bypass-export-v1.json",
+      "bytes": 2185,
+      "sha256": "abbb2e38f89d729b671a09ee54fbf4e4c9536108a2dbf62c7362493c96450d06",
+      "source": "notes/2026-11-26-fresh-turbo-evidence/official-reserve-bypass-export-v1.json",
+      "source_kind": "canonical_publication_snapshot",
+      "copy": "exact_bytes"
+    },
+    {
+      "path": "docs/experiments/2026-11-26-rtx5070/evidence/official-reserve-bypass-executor-v1.json",
+      "bytes": 530,
+      "sha256": "076bc9793334065b8f40e4c30d057cdacdfe0ee004239f897619262fac73ba4c",
+      "source": "notes/2026-11-26-fresh-turbo-evidence/official-reserve-bypass-executor-v1.json",
+      "source_kind": "canonical_publication_snapshot",
+      "copy": "exact_bytes"
+    },
+    {
+      "path": "docs/experiments/2026-11-26-rtx5070/evidence/nvfp4-bypass-binding-profile-v1.json",
+      "bytes": 2082,
+      "sha256": "81be6a464555c3f583fc7ae9c4cdc9567a346c7c40a3a13441f2e04aef74e898",
+      "source": "notes/2026-11-26-fresh-turbo-evidence/nvfp4-bypass-binding-profile-v1.json",
+      "source_kind": "canonical_publication_snapshot",
+      "copy": "exact_bytes"
+    },
+    {
+      "path": "docs/experiments/2026-11-26-rtx5070/evidence/nvfp4-bypass-counter-cpu-v1.json",
+      "bytes": 799,
+      "sha256": "829f5a17e32b257f04e007f0b656869ab59a78920999274448288be515de8a7c",
+      "source": "notes/2026-11-26-fresh-turbo-evidence/nvfp4-bypass-counter-cpu-v1.json",
+      "source_kind": "canonical_publication_snapshot",
+      "copy": "exact_bytes"
+    },
+    {
+      "path": "docs/assets/showcase/2026-11-26/contact.png",
+      "bytes": 2188628,
+      "sha256": "00a5fef86187b3f241847d07ea98089d0b4ca561ffc0e776f376fa601331c897",
+      "source": "three-column/contact.png",
+      "source_kind": "existing_review_media",
+      "copy": "exact_bytes"
+    },
+    {
+      "path": "docs/assets/showcase/2026-11-26/original-50.mp4",
+      "bytes": 549289,
+      "sha256": "f43768114e3622d5dfa22885a05d7cbe42f6857488698d0100a110f9699043ac",
+      "source": "three-column/original-50.mp4",
+      "source_kind": "existing_review_media",
+      "copy": "exact_bytes"
+    },
+    {
+      "path": "docs/assets/showcase/2026-11-26/turbo-native-4.mp4",
+      "bytes": 676858,
+      "sha256": "0850e3630bb8d6eab276222c22bce8ab464fcc1a1162aba5ea3cffb858f7c9c4",
+      "source": "three-column/turbo-native-4.mp4",
+      "source_kind": "existing_review_media",
+      "copy": "exact_bytes"
+    },
+    {
+      "path": "docs/assets/showcase/2026-11-26/int8-bypass-4.mp4",
+      "bytes": 710613,
+      "sha256": "d85427732ea9e7aeb47b6f66cbf9c06d7a3b2c174b774ef0688e19315401efb3",
+      "source": "three-column/int8-bypass-4.mp4",
+      "source_kind": "existing_review_media",
+      "copy": "exact_bytes"
+    },
+    {
+      "path": "docs/assets/showcase/2026-11-26/review.html",
+      "bytes": 2561,
+      "sha256": "a851f6d6f7271887ab0553dea5d2aaa8cf475adbc24db8ac02c3987f6b9e8d4e",
+      "source": "three-column/review.html",
+      "source_kind": "existing_review_media",
+      "copy": "exact_bytes"
+    },
+    {
+      "path": "docs/assets/showcase/2026-11-26/turbo-native-3.mp4",
+      "bytes": 651724,
+      "sha256": "437091aa35d673c26e1c2927d23d1ba123ef2edef8a86a42db1f515f5051d5aa",
+      "source": "four-column/turbo-native-3.mp4",
+      "source_kind": "existing_review_media",
+      "copy": "exact_bytes"
+    },
+    {
+      "path": "docs/assets/showcase/2026-11-26/trim-8.mp4",
+      "bytes": 684301,
+      "sha256": "8598e9db3887b51487c4603943430b16917bfd7f7d1a2c2c12bdb4a9f0dd798d",
+      "source": "four-column/trim-8.mp4",
+      "source_kind": "existing_review_media",
+      "copy": "exact_bytes"
+    },
+    {
+      "path": "docs/assets/showcase/2026-11-26/all-recipes-contact.png",
+      "bytes": 2910293,
+      "sha256": "166d86904bd1177234919f582d1f20eb6d2bd5fb5a7b38b18991a91f4ea0b16c",
+      "source": "four-column/contact.png",
+      "source_kind": "existing_review_media",
+      "copy": "exact_bytes"
+    }
+  ]
+}

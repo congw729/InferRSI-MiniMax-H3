@@ -1,0 +1,757 @@
+{
+  "schema": "h3-novel-dog-public-progress/v1",
+  "generated_at_utc": "2026-11-25T20:39:24.863400+00:00",
+  "scope": "Four complete recipes with the same once-encoded real prompt/seed/shape; each starts its own service. Video-only timing, not fresh-prompt E2E per clip.",
+  "timing_scope": "Native prompt wall and observed WebSocket node wall include transfers, load or waiting; GPU-only is not measured. Node/phase intervals may overlap and are not summed into total. One scene and one observation per recipe, not a paired performance claim.",
+  "quality_verdict": "INCONCLUSIVE",
+  "performance_verdict": "INCONCLUSIVE",
+  "exporter_sha256": "d884f2aa15a7ca714b22fa8458b76f0894c131e2b82132a80c0d2a308afdf51a",
+  "export_freeze_sha256": "1eae618124eaa674fd85691b71e8742eaec23f68329fae8e11000a4eb18d4926",
+  "media_contract_sha256": "d167116402001c669df0f6d23d458582b083fcf2ad3ddcb72ca2d08e7c449ad4",
+  "bindings_sha256": "c617a155508713af6bf9580eea7591a6eae099874e11f4982b33db1c1938f7f4",
+  "shared_condition_sha256": "8ca9e72c9906c8b5687b2d2453cdffeb2ad5cf14351f8ff0a554fc7f3e3d3028",
+  "shared_text_encoding": {
+    "status": "completed_separately",
+    "outer_result_sha256": "791076655a7cbc89396fae17e6abd2a857c54bfb9bb993a7cd6db3c759e1b9d7",
+    "controller_result_sha256": "153de70b77fa6765dca4aaa04d85c20cdc8f4bd9afb868f00081cbbd8b17a422",
+    "controller_wall_seconds": 24.565796400012914,
+    "outer_wall_seconds": 25.047312599956058,
+    "nodes": [
+      {
+        "node": "13",
+        "class_type": "CLIPLoader",
+        "observed_wall_seconds": 0.7702217,
+        "cached": false
+      },
+      {
+        "node": "11",
+        "class_type": "VAELoader",
+        "observed_wall_seconds": 0.2417296,
+        "cached": false
+      },
+      {
+        "node": "104",
+        "class_type": "MiniMaxH3ImageToVideo",
+        "observed_wall_seconds": 3.5701702,
+        "cached": false
+      },
+      {
+        "node": "1001",
+        "class_type": "SaveConditioning",
+        "observed_wall_seconds": 0.0037451,
+        "cached": false
+      }
+    ],
+    "cleanup": {
+      "outer_cleanup_verified": true,
+      "worker_thread_exited": true,
+      "controller_owned_root_exited": true,
+      "controller_job_close_requested": true,
+      "controller_cleanup_diagnostics_empty": true
+    }
+  },
+  "recipes": [
+    {
+      "recipe": "original-50",
+      "expected_steps": 50,
+      "status": "completed_unvalidated_media",
+      "quality_verdict": "INCONCLUSIVE",
+      "performance_verdict": "INCONCLUSIVE",
+      "frozen_recipe": {
+        "controller_sha256": "05da7282a3eac790a8a4b3470552083cd67a41bf25b693cdb4fea18864d77eba",
+        "profile_sha256": "d4c0eabc5237f08c4f8549f4aac1fce1199c9be34e56d63648203a0b0c534d58",
+        "graph_sha256": "8960fcff59d12fba17a625927cafd55d2bff122ce69ccfd182b8f794b9a0353f",
+        "asset_set_sha256": "de6848a0135415f086ad3fa53e94e40202bfc4d72bdf5d3eeafe3494bc9cdd7c",
+        "command_sha256": "bee0df557e1e69e711972fda04691b12066b61eebe8292383f124c4a3def40f2",
+        "outer_freeze_sha256": "528becdc4b4f3b6ad2659522f6bbf28b19c5283a2792c1532341119e71702d07"
+      },
+      "dispatches": 1,
+      "outer_wall_seconds": 263.98218659998383,
+      "source_hashes": {
+        "outer_result_sha256": "5b3faf2588b4c0650269d3a814cd711c7c8a28256637932662d7960efedbc62c",
+        "controller_result_sha256": "488ebb90d075344e2c59ff4e386f3e7646134dbd195153119916a7f22c494d11",
+        "events_sha256": "075c9b58e8d6eefb5ed4df512db29a6eb311b6c47a9cad55b3ab5e06685da8f9",
+        "resource_samples_sha256": "f3147c7d9cb0e7bdb5c22684adebd8c200b1f1324f43484fd6de45ab9102948d"
+      },
+      "controller_wall_seconds": 263.51253410003847,
+      "source_verification_seconds": 0.2955871,
+      "controller_phases": {
+        "asset_full_sha_checks": [
+          {
+            "asset_id": "original-dit",
+            "status": "complete",
+            "wall_seconds": 18.9661836
+          },
+          {
+            "asset_id": "video-vae",
+            "status": "complete",
+            "wall_seconds": 1.5269653
+          },
+          {
+            "asset_id": "audio-vae",
+            "status": "complete",
+            "wall_seconds": 0.3802437
+          }
+        ],
+        "asset_full_sha_complete_total_seconds": 20.873392600000003,
+        "service_spawn_to_dynamic_ready_seconds": 9.2947875,
+        "native_schema_verification_seconds": 0.1266256,
+        "conditioning_verification_seconds": 0.0033088,
+        "post_to_artifact_received_seconds": 232.4984739
+      },
+      "resources": {
+        "sample_count": 252,
+        "sampled_owned_rss_peak_bytes": 2841964544,
+        "sampled_owned_private_peak_bytes": 13129523200,
+        "controller_recorded_owned_rss_peak_bytes": 2841964544,
+        "controller_recorded_owned_private_peak_bytes": 13129523200,
+        "sampled_whole_board_gpu_used_peak_bytes": 10856955904,
+        "sampled_system_physical_available_min_bytes": 15220043776,
+        "sampled_system_commit_available_min_bytes": 30439145472,
+        "gpu_scope": "whole board, includes other applications; cached GPU samples possible; not Torch allocated",
+        "ram_scope": "owned process group sampled RSS/private; sampled peaks, not allocation peaks"
+      },
+      "cleanup": {
+        "outer_cleanup_verified": true,
+        "worker_thread_exited": true,
+        "controller_owned_root_exited": true,
+        "controller_job_close_requested": true,
+        "controller_cleanup_diagnostics_empty": true
+      },
+      "nodes": [
+        {
+          "node": "6",
+          "class_type": "UNETLoader",
+          "observed_wall_seconds": 0.1347065,
+          "cached": false
+        },
+        {
+          "node": "11",
+          "class_type": "VAELoader",
+          "observed_wall_seconds": 0.2240714,
+          "cached": false
+        },
+        {
+          "node": "24",
+          "class_type": "VAELoader",
+          "observed_wall_seconds": 0.0543496,
+          "cached": false
+        },
+        {
+          "node": "148",
+          "class_type": "MiniMaxH3SigmaShift",
+          "observed_wall_seconds": 0.0043684,
+          "cached": false
+        },
+        {
+          "node": "15",
+          "class_type": "RandomNoise",
+          "observed_wall_seconds": 0.0002316,
+          "cached": false
+        },
+        {
+          "node": "17",
+          "class_type": "KSamplerSelect",
+          "observed_wall_seconds": 0.0001132,
+          "cached": false
+        },
+        {
+          "node": "9",
+          "class_type": "BasicScheduler",
+          "observed_wall_seconds": 0.0013261,
+          "cached": false
+        },
+        {
+          "node": "16",
+          "class_type": "BasicGuider",
+          "observed_wall_seconds": 0.0003833,
+          "cached": false
+        },
+        {
+          "node": "14",
+          "class_type": "SamplerCustomAdvanced",
+          "observed_wall_seconds": 229.2725466,
+          "cached": false
+        },
+        {
+          "node": "10",
+          "class_type": "VAEDecode",
+          "observed_wall_seconds": 1.3602528,
+          "cached": false
+        },
+        {
+          "node": "23",
+          "class_type": "VAEDecodeAudio",
+          "observed_wall_seconds": 0.5160841,
+          "cached": false
+        },
+        {
+          "node": "91",
+          "class_type": "CreateVideo",
+          "observed_wall_seconds": 0.000669,
+          "cached": false
+        },
+        {
+          "node": "92",
+          "class_type": "SaveVideo",
+          "observed_wall_seconds": 0.3370715,
+          "cached": false
+        },
+        {
+          "node": "1001",
+          "class_type": "ConditioningLoader",
+          "observed_wall_seconds": 0.0005988,
+          "cached": false
+        },
+        {
+          "node": "1002",
+          "class_type": "EmptyMiniMaxH3LatentAV",
+          "observed_wall_seconds": 0.0047616,
+          "cached": false
+        }
+      ],
+      "native_prompt_wall_seconds": 231.921,
+      "sampler_observed_wall_seconds": 229.2725466,
+      "gpu_compute_only_seconds": null,
+      "artifact": {
+        "bytes": 549289,
+        "sha256": "f43768114e3622d5dfa22885a05d7cbe42f6857488698d0100a110f9699043ac"
+      }
+    },
+    {
+      "recipe": "turbo-native-4",
+      "expected_steps": 4,
+      "status": "completed_unvalidated_media",
+      "quality_verdict": "INCONCLUSIVE",
+      "performance_verdict": "INCONCLUSIVE",
+      "frozen_recipe": {
+        "controller_sha256": "05da7282a3eac790a8a4b3470552083cd67a41bf25b693cdb4fea18864d77eba",
+        "profile_sha256": "5a9f7ea5c16da8d65f2b59db65417a73d26dce7dc159ab2b47ef51731c16139c",
+        "graph_sha256": "119cde2046a5398c16fce075c378a099b633173164be45789f0b4160c7795c41",
+        "asset_set_sha256": "4f43082899ac7818ebaeb4e911904bd258c4fae6d8d78ad11efa31f3fab0f95d",
+        "command_sha256": "6295251dc77a2dc663029ff7443e24982c588b78b5f35e66c857ec7f4760578c",
+        "outer_freeze_sha256": "528becdc4b4f3b6ad2659522f6bbf28b19c5283a2792c1532341119e71702d07"
+      },
+      "dispatches": 1,
+      "outer_wall_seconds": 58.46499440004118,
+      "source_hashes": {
+        "outer_result_sha256": "ae170d5b709834dc9acbb40c72c1039a6100d4aea5769e78ad7bf72638c6ecd9",
+        "controller_result_sha256": "f54da62adad357009b1a2705b3360d164fd039846eb2b14ccb451336d0eafeb0",
+        "events_sha256": "b6f14ef6a2d61f6b79943a1c38fc162fdc201c56f1ccd81420bfdc29faea65f6",
+        "resource_samples_sha256": "e2e8f3933e8735e9b7d37c931e1563bd14f13e4e5cc3b18231630e20feb37556"
+      },
+      "controller_wall_seconds": 57.92616979999002,
+      "source_verification_seconds": 0.3182747,
+      "controller_phases": {
+        "asset_full_sha_checks": [
+          {
+            "asset_id": "original-dit",
+            "status": "complete",
+            "wall_seconds": 18.9978037
+          },
+          {
+            "asset_id": "video-vae",
+            "status": "complete",
+            "wall_seconds": 1.5677114
+          },
+          {
+            "asset_id": "audio-vae",
+            "status": "complete",
+            "wall_seconds": 0.3967795
+          },
+          {
+            "asset_id": "turbo-v4-step600-ema",
+            "status": "complete",
+            "wall_seconds": 0.4235264
+          }
+        ],
+        "asset_full_sha_complete_total_seconds": 21.385821,
+        "service_spawn_to_dynamic_ready_seconds": 8.2199236,
+        "native_schema_verification_seconds": 0.294195,
+        "conditioning_verification_seconds": 0.0029905,
+        "post_to_artifact_received_seconds": 27.2851526
+      },
+      "resources": {
+        "sample_count": 56,
+        "sampled_owned_rss_peak_bytes": 2926759936,
+        "sampled_owned_private_peak_bytes": 13286899712,
+        "controller_recorded_owned_rss_peak_bytes": 2926759936,
+        "controller_recorded_owned_private_peak_bytes": 13286899712,
+        "sampled_whole_board_gpu_used_peak_bytes": 10882121728,
+        "sampled_system_physical_available_min_bytes": 15202779136,
+        "sampled_system_commit_available_min_bytes": 30321401856,
+        "gpu_scope": "whole board, includes other applications; cached GPU samples possible; not Torch allocated",
+        "ram_scope": "owned process group sampled RSS/private; sampled peaks, not allocation peaks"
+      },
+      "cleanup": {
+        "outer_cleanup_verified": true,
+        "worker_thread_exited": true,
+        "controller_owned_root_exited": true,
+        "controller_job_close_requested": true,
+        "controller_cleanup_diagnostics_empty": true
+      },
+      "nodes": [
+        {
+          "node": "6",
+          "class_type": "UNETLoader",
+          "observed_wall_seconds": 0.1323524,
+          "cached": false
+        },
+        {
+          "node": "11",
+          "class_type": "VAELoader",
+          "observed_wall_seconds": 0.2223024,
+          "cached": false
+        },
+        {
+          "node": "24",
+          "class_type": "VAELoader",
+          "observed_wall_seconds": 0.0552433,
+          "cached": false
+        },
+        {
+          "node": "148",
+          "class_type": "MiniMaxH3SigmaShift",
+          "observed_wall_seconds": 0.0003237,
+          "cached": false
+        },
+        {
+          "node": "15",
+          "class_type": "RandomNoise",
+          "observed_wall_seconds": 0.0015892,
+          "cached": false
+        },
+        {
+          "node": "17",
+          "class_type": "KSamplerSelect",
+          "observed_wall_seconds": 0.0002409,
+          "cached": false
+        },
+        {
+          "node": "9",
+          "class_type": "BasicScheduler",
+          "observed_wall_seconds": 0.0011139,
+          "cached": false
+        },
+        {
+          "node": "16",
+          "class_type": "BasicGuider",
+          "observed_wall_seconds": 0.0002769,
+          "cached": false
+        },
+        {
+          "node": "14",
+          "class_type": "SamplerCustomAdvanced",
+          "observed_wall_seconds": 23.7895858,
+          "cached": false
+        },
+        {
+          "node": "10",
+          "class_type": "VAEDecode",
+          "observed_wall_seconds": 1.4102539,
+          "cached": false
+        },
+        {
+          "node": "23",
+          "class_type": "VAEDecodeAudio",
+          "observed_wall_seconds": 0.4999139,
+          "cached": false
+        },
+        {
+          "node": "91",
+          "class_type": "CreateVideo",
+          "observed_wall_seconds": 0.0006555,
+          "cached": false
+        },
+        {
+          "node": "92",
+          "class_type": "SaveVideo",
+          "observed_wall_seconds": 0.3551785,
+          "cached": false
+        },
+        {
+          "node": "1001",
+          "class_type": "ConditioningLoader",
+          "observed_wall_seconds": 0.0008244,
+          "cached": false
+        },
+        {
+          "node": "1002",
+          "class_type": "EmptyMiniMaxH3LatentAV",
+          "observed_wall_seconds": 0.0046587,
+          "cached": false
+        },
+        {
+          "node": "1100",
+          "class_type": "LoraLoaderModelOnly",
+          "observed_wall_seconds": 0.0210438,
+          "cached": false
+        }
+      ],
+      "native_prompt_wall_seconds": 26.505,
+      "sampler_observed_wall_seconds": 23.7895858,
+      "gpu_compute_only_seconds": null,
+      "artifact": {
+        "bytes": 676858,
+        "sha256": "0850e3630bb8d6eab276222c22bce8ab464fcc1a1162aba5ea3cffb858f7c9c4"
+      }
+    },
+    {
+      "recipe": "turbo-native-3",
+      "expected_steps": 3,
+      "status": "completed_unvalidated_media",
+      "quality_verdict": "INCONCLUSIVE",
+      "performance_verdict": "INCONCLUSIVE",
+      "frozen_recipe": {
+        "controller_sha256": "05da7282a3eac790a8a4b3470552083cd67a41bf25b693cdb4fea18864d77eba",
+        "profile_sha256": "bae5ed7aa7ec7a288acacebe3c1cd064028f8bad54f6f013f3cae01e537649ee",
+        "graph_sha256": "c49a8c60ea361d4bb0a03fca1e86153f80a7463424aa7b9db9b611649e7c32c9",
+        "asset_set_sha256": "f0e6a04d4faaa5146f9b74781513f97cabdeeac6d72fff717c958961c4784ffb",
+        "command_sha256": "851a775e98b54ba1267599616e1afaf4ba958226a9b31e026a8f968e1f14482c",
+        "outer_freeze_sha256": "528becdc4b4f3b6ad2659522f6bbf28b19c5283a2792c1532341119e71702d07"
+      },
+      "dispatches": 1,
+      "outer_wall_seconds": 53.06691519997548,
+      "source_hashes": {
+        "outer_result_sha256": "ad099349331211a2874ac1129ccd23ded3fd069f433897eaaada78a434154d71",
+        "controller_result_sha256": "edbfd33e3b31c5e08d6e4c663f879978f6dcca4985de83fcef53589e29619615",
+        "events_sha256": "92484b9b74fa9e5cae6fcc97c2df9ca7c5fe54a6aeba3d6dc7f2ec59396f2c14",
+        "resource_samples_sha256": "370b3282db5a87b3c0a7c9f51d46320d5ab4d75aeaa40007bead529453fe459d"
+      },
+      "controller_wall_seconds": 52.53974569996353,
+      "source_verification_seconds": 0.3078232,
+      "controller_phases": {
+        "asset_full_sha_checks": [
+          {
+            "asset_id": "original-dit",
+            "status": "complete",
+            "wall_seconds": 18.9568314
+          },
+          {
+            "asset_id": "video-vae",
+            "status": "complete",
+            "wall_seconds": 1.5314919
+          },
+          {
+            "asset_id": "audio-vae",
+            "status": "complete",
+            "wall_seconds": 0.4006124
+          },
+          {
+            "asset_id": "turbo-v4-step600-ema",
+            "status": "complete",
+            "wall_seconds": 0.4325408
+          }
+        ],
+        "asset_full_sha_complete_total_seconds": 21.3214765,
+        "service_spawn_to_dynamic_ready_seconds": 8.2254215,
+        "native_schema_verification_seconds": 0.2042942,
+        "conditioning_verification_seconds": 0.0030215,
+        "post_to_artifact_received_seconds": 22.0558489
+      },
+      "resources": {
+        "sample_count": 51,
+        "sampled_owned_rss_peak_bytes": 2936991744,
+        "sampled_owned_private_peak_bytes": 13219987456,
+        "controller_recorded_owned_rss_peak_bytes": 2936991744,
+        "controller_recorded_owned_private_peak_bytes": 13219987456,
+        "sampled_whole_board_gpu_used_peak_bytes": 10882121728,
+        "sampled_system_physical_available_min_bytes": 15253164032,
+        "sampled_system_commit_available_min_bytes": 30579609600,
+        "gpu_scope": "whole board, includes other applications; cached GPU samples possible; not Torch allocated",
+        "ram_scope": "owned process group sampled RSS/private; sampled peaks, not allocation peaks"
+      },
+      "cleanup": {
+        "outer_cleanup_verified": true,
+        "worker_thread_exited": true,
+        "controller_owned_root_exited": true,
+        "controller_job_close_requested": true,
+        "controller_cleanup_diagnostics_empty": true
+      },
+      "nodes": [
+        {
+          "node": "6",
+          "class_type": "UNETLoader",
+          "observed_wall_seconds": 0.1311295,
+          "cached": false
+        },
+        {
+          "node": "11",
+          "class_type": "VAELoader",
+          "observed_wall_seconds": 0.2243532,
+          "cached": false
+        },
+        {
+          "node": "24",
+          "class_type": "VAELoader",
+          "observed_wall_seconds": 0.0574613,
+          "cached": false
+        },
+        {
+          "node": "148",
+          "class_type": "MiniMaxH3SigmaShift",
+          "observed_wall_seconds": 0.0004192,
+          "cached": false
+        },
+        {
+          "node": "15",
+          "class_type": "RandomNoise",
+          "observed_wall_seconds": 0.0001522,
+          "cached": false
+        },
+        {
+          "node": "17",
+          "class_type": "KSamplerSelect",
+          "observed_wall_seconds": 8.98e-05,
+          "cached": false
+        },
+        {
+          "node": "9",
+          "class_type": "BasicScheduler",
+          "observed_wall_seconds": 0.0019197,
+          "cached": false
+        },
+        {
+          "node": "16",
+          "class_type": "BasicGuider",
+          "observed_wall_seconds": 0.0002618,
+          "cached": false
+        },
+        {
+          "node": "14",
+          "class_type": "SamplerCustomAdvanced",
+          "observed_wall_seconds": 18.5054183,
+          "cached": false
+        },
+        {
+          "node": "10",
+          "class_type": "VAEDecode",
+          "observed_wall_seconds": 1.3485477,
+          "cached": false
+        },
+        {
+          "node": "23",
+          "class_type": "VAEDecodeAudio",
+          "observed_wall_seconds": 0.4938572,
+          "cached": false
+        },
+        {
+          "node": "91",
+          "class_type": "CreateVideo",
+          "observed_wall_seconds": 0.0006789,
+          "cached": false
+        },
+        {
+          "node": "92",
+          "class_type": "SaveVideo",
+          "observed_wall_seconds": 0.3507869,
+          "cached": false
+        },
+        {
+          "node": "1001",
+          "class_type": "ConditioningLoader",
+          "observed_wall_seconds": 0.0006389,
+          "cached": false
+        },
+        {
+          "node": "1002",
+          "class_type": "EmptyMiniMaxH3LatentAV",
+          "observed_wall_seconds": 0.0043258,
+          "cached": false
+        },
+        {
+          "node": "1100",
+          "class_type": "LoraLoaderModelOnly",
+          "observed_wall_seconds": 0.0223032,
+          "cached": false
+        }
+      ],
+      "native_prompt_wall_seconds": 21.152,
+      "sampler_observed_wall_seconds": 18.5054183,
+      "gpu_compute_only_seconds": null,
+      "artifact": {
+        "bytes": 651724,
+        "sha256": "437091aa35d673c26e1c2927d23d1ba123ef2edef8a86a42db1f515f5051d5aa"
+      }
+    },
+    {
+      "recipe": "trim-8",
+      "expected_steps": 8,
+      "status": "completed_unvalidated_media",
+      "quality_verdict": "INCONCLUSIVE",
+      "performance_verdict": "INCONCLUSIVE",
+      "frozen_recipe": {
+        "controller_sha256": "05da7282a3eac790a8a4b3470552083cd67a41bf25b693cdb4fea18864d77eba",
+        "profile_sha256": "7c18eef1e8cd0d02f26079e496bfac417e9d079be958b347ef7b8725c9e58087",
+        "graph_sha256": "a3772c37d3aa6a2279b09c41c4d86ec68690befd7c08bd71cc9cc2291f9e564a",
+        "asset_set_sha256": "c1507b121962e250f2d74c7dce2f4e0e63e7de8e55a39c2d2795e336106de2a0",
+        "command_sha256": "99fbfa7720ed167fd1f2e98e9d72830b7fe225cdda7cb5066b24a2468c4d64cb",
+        "outer_freeze_sha256": "528becdc4b4f3b6ad2659522f6bbf28b19c5283a2792c1532341119e71702d07"
+      },
+      "dispatches": 1,
+      "outer_wall_seconds": 27.899393500003498,
+      "source_hashes": {
+        "outer_result_sha256": "ad35ba7626e1387f68e7cce55261724a056ccfb008cb5ea08059f210ff7bd745",
+        "controller_result_sha256": "8d20c80e0f9cdcb6d960597d5d19e7926bdf7bbe6705836b759f98d8e12f9991",
+        "events_sha256": "e9237553f6f182ce6a9494b7ee05a17412ff51e741c77a55b1e61dd1d7aceb8d",
+        "resource_samples_sha256": "a198f2fdb435c42723c3dac8025acb8721b635b19530bc47bb0b6dd02b704408"
+      },
+      "controller_wall_seconds": 27.36173579999013,
+      "source_verification_seconds": 0.3166772,
+      "controller_phases": {
+        "asset_full_sha_checks": [
+          {
+            "asset_id": "trim-dit",
+            "status": "complete",
+            "wall_seconds": 6.5961233
+          },
+          {
+            "asset_id": "video-vae",
+            "status": "complete",
+            "wall_seconds": 1.7515636
+          },
+          {
+            "asset_id": "audio-vae",
+            "status": "complete",
+            "wall_seconds": 0.3534503
+          }
+        ],
+        "asset_full_sha_complete_total_seconds": 8.7011372,
+        "service_spawn_to_dynamic_ready_seconds": 7.2361508,
+        "native_schema_verification_seconds": 0.1801131,
+        "conditioning_verification_seconds": 0.0024709,
+        "post_to_artifact_received_seconds": 10.495416
+      },
+      "resources": {
+        "sample_count": 27,
+        "sampled_owned_rss_peak_bytes": 5463953408,
+        "sampled_owned_private_peak_bytes": 14571634688,
+        "controller_recorded_owned_rss_peak_bytes": 5463953408,
+        "controller_recorded_owned_private_peak_bytes": 14571634688,
+        "sampled_whole_board_gpu_used_peak_bytes": 10708058112,
+        "sampled_system_physical_available_min_bytes": 11565187072,
+        "sampled_system_commit_available_min_bytes": 29263974400,
+        "gpu_scope": "whole board, includes other applications; cached GPU samples possible; not Torch allocated",
+        "ram_scope": "owned process group sampled RSS/private; sampled peaks, not allocation peaks"
+      },
+      "cleanup": {
+        "outer_cleanup_verified": true,
+        "worker_thread_exited": true,
+        "controller_owned_root_exited": true,
+        "controller_job_close_requested": true,
+        "controller_cleanup_diagnostics_empty": true
+      },
+      "nodes": [
+        {
+          "node": "6",
+          "class_type": "UNETLoader",
+          "observed_wall_seconds": 0.2934829,
+          "cached": false
+        },
+        {
+          "node": "11",
+          "class_type": "VAELoader",
+          "observed_wall_seconds": 0.2042871,
+          "cached": false
+        },
+        {
+          "node": "24",
+          "class_type": "VAELoader",
+          "observed_wall_seconds": 0.0462587,
+          "cached": false
+        },
+        {
+          "node": "148",
+          "class_type": "MiniMaxH3SigmaShift",
+          "observed_wall_seconds": 0.0030695,
+          "cached": false
+        },
+        {
+          "node": "128",
+          "class_type": "ModelAttentionBackend",
+          "observed_wall_seconds": 0.0001503,
+          "cached": false
+        },
+        {
+          "node": "127",
+          "class_type": "BlockSparseAttention",
+          "observed_wall_seconds": 0.0004447,
+          "cached": false
+        },
+        {
+          "node": "15",
+          "class_type": "RandomNoise",
+          "observed_wall_seconds": 6.85e-05,
+          "cached": false
+        },
+        {
+          "node": "17",
+          "class_type": "KSamplerSelect",
+          "observed_wall_seconds": 0.0001372,
+          "cached": false
+        },
+        {
+          "node": "9",
+          "class_type": "BasicScheduler",
+          "observed_wall_seconds": 0.0004074,
+          "cached": false
+        },
+        {
+          "node": "16",
+          "class_type": "BasicGuider",
+          "observed_wall_seconds": 0.0002372,
+          "cached": false
+        },
+        {
+          "node": "14",
+          "class_type": "SamplerCustomAdvanced",
+          "observed_wall_seconds": 7.1718639,
+          "cached": false
+        },
+        {
+          "node": "10",
+          "class_type": "VAEDecode",
+          "observed_wall_seconds": 1.0429311,
+          "cached": false
+        },
+        {
+          "node": "23",
+          "class_type": "VAEDecodeAudio",
+          "observed_wall_seconds": 0.39992,
+          "cached": false
+        },
+        {
+          "node": "91",
+          "class_type": "CreateVideo",
+          "observed_wall_seconds": 0.0005914,
+          "cached": false
+        },
+        {
+          "node": "92",
+          "class_type": "SaveVideo",
+          "observed_wall_seconds": 0.3383504,
+          "cached": false
+        },
+        {
+          "node": "1001",
+          "class_type": "ConditioningLoader",
+          "observed_wall_seconds": 0.0005693,
+          "cached": false
+        },
+        {
+          "node": "1002",
+          "class_type": "EmptyMiniMaxH3LatentAV",
+          "observed_wall_seconds": 0.0039868,
+          "cached": false
+        }
+      ],
+      "native_prompt_wall_seconds": 9.516,
+      "sampler_observed_wall_seconds": 7.1718639,
+      "gpu_compute_only_seconds": null,
+      "artifact": {
+        "bytes": 684301,
+        "sha256": "8598e9db3887b51487c4603943430b16917bfd7f7d1a2c2c12bdb4a9f0dd798d"
+      }
+    }
+  ]
+}

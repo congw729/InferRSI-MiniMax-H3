@@ -1,0 +1,73 @@
+{
+  "schema": "h3-int8-bypass-independent-readonly-review/v1",
+  "attempt": "bypass-001",
+  "review_kind": "Independent source, terminal receipt, native route and sampled-resource audit; no GPU, media decode or new model execution.",
+  "claim": "INCONCLUSIVE",
+  "quality_verdict": "INCONCLUSIVE",
+  "performance_verdict": "INCONCLUSIVE",
+  "model_dispatches_by_review": 0,
+  "torch_imported": false,
+  "checks": {
+    "terminal_and_executor_identity": true,
+    "one_POST_four_uncached_steps": true,
+    "frozen_outer_self_files": 11,
+    "actual_command_equals_frozen_argv": true,
+    "native_ready_and_counter_files_equal_receipt": true,
+    "actual_native_route_contract": true,
+    "owned_cleanup_confirmed": true,
+    "sampled_resource_bounds": true,
+    "resource_peaks_recomputed": true
+  },
+  "sources": {
+    "control-result.json": "950dbd7e004c74a428a227c1a66b395613b5cf60f8d1a42b345dc21854d91b3a",
+    "controller/result.json": "ac42010416dd51fb35d1cfbefbace2bdb0551ce2ef2f51cc9fe9c9117d23cfad",
+    "controller/execution.json": "e3efbb31536802dfa704fb47650be1cbf5359e033191c5546a15c244f8ce40e3",
+    "controller/resources.jsonl": "62d2ccaf9f694dec4c848807ac146144171518cc226dad261997e6e58a5fa8c7"
+  },
+  "execution_sources": {
+    "outer_freeze_sha256": "05fcafe73a7752a43773c3700c6701703f073ba9d92cfef03b1522a6f79a0606",
+    "command_sha256": "7c13563c7ffe242470c26d278371c8a6f86d16565f8758c8e7310672a7cad850",
+    "controller_sha256": "8f5c72194ad59bbfad171da15d5acbf79b1239c5f24469aeff5bbe8b3df6c82d",
+    "gates_sha256": "1c7dbf1bca59d041dc2de5cf0cad4f0565a043e6596d7515c3cb056bc0e1622f",
+    "native_route_sha256": "20a48e8319f66d102903e287e6464c0bdab174d0ca35abece15dc4af6d661c90"
+  },
+  "seconds": {
+    "native_prompt_wall_seconds": 24.662,
+    "sampler_observed_wall_seconds": 21.9396654,
+    "gpu_compute_only_seconds": null,
+    "controller_entry_through_finally": 55.58572410000488,
+    "executor": 55.691023399995174
+  },
+  "native_counts": {
+    "bypass_loader_calls": 1,
+    "create_calls": 1,
+    "created_unique_hooks": 259,
+    "injected_unique_hooks": 259,
+    "forward_unique_hooks": 259,
+    "bypass_forward_calls": 1012,
+    "model_calls": 4,
+    "regular_weight_patch_keys": 0,
+    "input_regular_weight_patch_keys": 0,
+    "loader_add_patches_calls": 0,
+    "native_call_errors": 0,
+    "native_eject_calls_observed": 259
+  },
+  "adapter_payload_bytes_at_injection": 779792384,
+  "resources": {
+    "samples": 54,
+    "peak_owned_rss_bytes": 2825654272,
+    "peak_owned_private_bytes": 13143871488,
+    "minimum_available_physical_bytes": 15311568896,
+    "minimum_available_commit_bytes": 30645927936,
+    "minimum_whole_board_free_bytes": 1659895808,
+    "peak_whole_board_used_bytes": 10864295936,
+    "minimum_E_free_bytes": 353197076480,
+    "measurement_scope": "Owned Job process sums and sampled nvidia-smi whole-board memory; not Torch allocator peaks or exclusive model VRAM."
+  },
+  "limitations": [
+    "One scene and seed, one candidate observation; wall times are not GPU-only or a statistical speed claim.",
+    "Bypass changes the native LoRA arithmetic path. Media structure and perceptual quality are separate and pending this audit.",
+    "Native eject restores forward hooks; it does not prove adapter CUDA tensors were released before decoder. Final owned Job exit is confirmed.",
+    "Sampled whole-board GPU memory may include unrelated applications; sampling can miss instantaneous peaks."
+  ]
+}

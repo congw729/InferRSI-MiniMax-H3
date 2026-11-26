@@ -1,0 +1,181 @@
+{
+  "schema": "h3-reserve-media-exact/v1",
+  "status": "completed",
+  "claim": "INCONCLUSIVE",
+  "media_equivalence_verdict": "PASS",
+  "quality_verdict": "INCONCLUSIVE",
+  "performance_verdict": "INCONCLUSIVE",
+  "model_dispatches": 0,
+  "execution_freeze_sha256": "2d21b938a3d9d1fb9e29cd6cb64dc52462f97a3af571370da3fca4c0f616505a",
+  "actual_receipts_sha256": "3ba616e4fa1e370570a933ee1411d9a961d1147ae818960507fa462e9e03a153",
+  "columns": [
+    {
+      "role": "historical-IO",
+      "controller_sha256": "8f00309b61524623f9a979aff1574a38e8451ff2d15327b37b3f8ee24f65d8fa",
+      "outer_sha256": "59318083bbdde858495462fc4a82eab1e3574443032361c3762898ab9697c763",
+      "artifact": {
+        "relative_to_run": "output\\novel-dog\\turbo-native-4_00001_.mp4",
+        "bytes": 676858,
+        "sha256": "0850e3630bb8d6eab276222c22bce8ab464fcc1a1162aba5ea3cffb858f7c9c4"
+      },
+      "reserve_vram_gb": 3.0,
+      "native_seconds": 26.368,
+      "sampler_seconds": 23.7316826,
+      "io_observation_status": "observed",
+      "history_sha256": "ca2e51ad98a0211fd83c4015ab7af0f5bbb8371a192e83f5bc10f735e73377fe",
+      "timing_sha256": "82011809567137e1091673eaf51d07ac705b73beaa1478bd5ee09d8a29824ccd",
+      "decoded": {
+        "source_sha256": "0850e3630bb8d6eab276222c22bce8ab464fcc1a1162aba5ea3cffb858f7c9c4",
+        "rgb_sha256": "d6a54e521ac4d906195337b3c1db2bf8977477f52c3644b5b2c6a7e5cd357971",
+        "video_timeline_sha256": "197946269366394c46c284a4cda1f988d9dc0b6903d70765f6f8b0e2c895f55b",
+        "pcm_sha256": "44746662c8bc4e083aa1a49d15393c0bb819820fe8a1c06136791304c7e4ebe2",
+        "audio_timeline_sha256": "eb2173ad849abcde32f4fafe998528685c2b7839854bc3a5b47fee0616df528b",
+        "audio_format": {
+          "native_format": "fltp",
+          "native_dtype": "<f4",
+          "native_planar": true,
+          "layout": "stereo",
+          "channel_order": [
+            "FL",
+            "FR"
+          ],
+          "rate": 32000,
+          "canonical_layout": "sample-major interleaved",
+          "canonical_dtype": "<f4"
+        },
+        "video_frames": 73,
+        "audio_samples": 97334,
+        "full_demux_eof": true,
+        "input_unchanged": true
+      }
+    },
+    {
+      "role": "B2",
+      "controller_sha256": "2cb4bafa93077f5af4662316bf1d2b5bfa42d5e3352be7d61419713626122e67",
+      "outer_sha256": "caadac3d2c4a5941b18d8e8463012157b216381d5bb7315def60992bc336a164",
+      "artifact": {
+        "relative_to_run": "output\\novel-dog\\turbo-native-4_00001_.mp4",
+        "bytes": 676858,
+        "sha256": "0850e3630bb8d6eab276222c22bce8ab464fcc1a1162aba5ea3cffb858f7c9c4"
+      },
+      "reserve_vram_gb": 2.0,
+      "native_seconds": 26.456,
+      "sampler_seconds": 23.8185521,
+      "io_observation_status": "observed",
+      "history_sha256": "f157c574799e2729209aef57773feba54a9568576dbee240742dd413279326c6",
+      "timing_sha256": "859e8ff1ace27d2af19451ed541152867e835ed663f00a3eb2928f1c5dc9177a",
+      "decoded": {
+        "source_sha256": "0850e3630bb8d6eab276222c22bce8ab464fcc1a1162aba5ea3cffb858f7c9c4",
+        "rgb_sha256": "d6a54e521ac4d906195337b3c1db2bf8977477f52c3644b5b2c6a7e5cd357971",
+        "video_timeline_sha256": "197946269366394c46c284a4cda1f988d9dc0b6903d70765f6f8b0e2c895f55b",
+        "pcm_sha256": "44746662c8bc4e083aa1a49d15393c0bb819820fe8a1c06136791304c7e4ebe2",
+        "audio_timeline_sha256": "eb2173ad849abcde32f4fafe998528685c2b7839854bc3a5b47fee0616df528b",
+        "audio_format": {
+          "native_format": "fltp",
+          "native_dtype": "<f4",
+          "native_planar": true,
+          "layout": "stereo",
+          "channel_order": [
+            "FL",
+            "FR"
+          ],
+          "rate": 32000,
+          "canonical_layout": "sample-major interleaved",
+          "canonical_dtype": "<f4"
+        },
+        "video_frames": 73,
+        "audio_samples": 97334,
+        "full_demux_eof": true,
+        "input_unchanged": true
+      }
+    },
+    {
+      "role": "A2",
+      "controller_sha256": "427496d46ec13f5a532edf41899b6d32a641732356b92220944324c221c9694e",
+      "outer_sha256": "fce15d20b9ba3d5df7d6cace7def2f451131b6fd9dae00a4e57edb8e81cc7a47",
+      "artifact": {
+        "relative_to_run": "output\\novel-dog\\turbo-native-4_00001_.mp4",
+        "bytes": 676858,
+        "sha256": "0850e3630bb8d6eab276222c22bce8ab464fcc1a1162aba5ea3cffb858f7c9c4"
+      },
+      "reserve_vram_gb": 3.0,
+      "native_seconds": 26.594,
+      "sampler_seconds": 23.9561976,
+      "io_observation_status": "observed",
+      "history_sha256": "bb53be689dce06ac158bf7ab1b6bca42d8e99f0291da67f4e26be6e103a50e76",
+      "timing_sha256": "6a61af79695fd6ef1f5e6e878d1314012e76710a0f0898ff38eb205ae75f3925",
+      "decoded": {
+        "source_sha256": "0850e3630bb8d6eab276222c22bce8ab464fcc1a1162aba5ea3cffb858f7c9c4",
+        "rgb_sha256": "d6a54e521ac4d906195337b3c1db2bf8977477f52c3644b5b2c6a7e5cd357971",
+        "video_timeline_sha256": "197946269366394c46c284a4cda1f988d9dc0b6903d70765f6f8b0e2c895f55b",
+        "pcm_sha256": "44746662c8bc4e083aa1a49d15393c0bb819820fe8a1c06136791304c7e4ebe2",
+        "audio_timeline_sha256": "eb2173ad849abcde32f4fafe998528685c2b7839854bc3a5b47fee0616df528b",
+        "audio_format": {
+          "native_format": "fltp",
+          "native_dtype": "<f4",
+          "native_planar": true,
+          "layout": "stereo",
+          "channel_order": [
+            "FL",
+            "FR"
+          ],
+          "rate": 32000,
+          "canonical_layout": "sample-major interleaved",
+          "canonical_dtype": "<f4"
+        },
+        "video_frames": 73,
+        "audio_samples": 97334,
+        "full_demux_eof": true,
+        "input_unchanged": true
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "left": "historical-IO",
+      "right": "B2",
+      "fields": {
+        "rgb_sha256": true,
+        "pcm_sha256": true,
+        "video_timeline_sha256": true,
+        "audio_timeline_sha256": true,
+        "audio_format": true,
+        "video_frames": true,
+        "audio_samples": true
+      },
+      "mp4_sha_exact": true
+    },
+    {
+      "left": "historical-IO",
+      "right": "A2",
+      "fields": {
+        "rgb_sha256": true,
+        "pcm_sha256": true,
+        "video_timeline_sha256": true,
+        "audio_timeline_sha256": true,
+        "audio_format": true,
+        "video_frames": true,
+        "audio_samples": true
+      },
+      "mp4_sha_exact": true
+    },
+    {
+      "left": "B2",
+      "right": "A2",
+      "fields": {
+        "rgb_sha256": true,
+        "pcm_sha256": true,
+        "video_timeline_sha256": true,
+        "audio_timeline_sha256": true,
+        "audio_format": true,
+        "video_frames": true,
+        "audio_samples": true
+      },
+      "mp4_sha_exact": true
+    }
+  ],
+  "scope": "Historical observed reserve3, then reserve2 B2 and reserve3 A2; one fixed dog scene, no broad quality/performance claim",
+  "elapsed_seconds": 0.43061019998276606,
+  "peak_own_rss_bytes": 53239808,
+  "torch_imported": false
+}

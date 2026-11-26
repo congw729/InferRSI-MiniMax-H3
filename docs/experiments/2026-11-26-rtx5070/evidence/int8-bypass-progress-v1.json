@@ -1,0 +1,189 @@
+{
+  "schema": "h3-native-int8-bypass-progress/v1",
+  "claim": "INCONCLUSIVE",
+  "quality_verdict": "INCONCLUSIVE",
+  "performance_verdict": "INCONCLUSIVE",
+  "status": "completed",
+  "one_post": 1,
+  "case": "novel-dog-log-occlusion",
+  "prompt_sha256": "40deb9d77bf1d8268c305fad61094922e11a554b1454789b7173a9ed4b2f8bcd",
+  "profile": "full original H3 INT8 ConvRot + Turbo v4 step600 EMA, native LoRA bypass",
+  "shape": {
+    "width": 384,
+    "height": 256,
+    "frames": 73,
+    "fps": 24,
+    "seed": 424242,
+    "steps": 4
+  },
+  "video_vae": "original 36-layer INT8 ConvRot",
+  "audio": "native generated audio",
+  "text_condition": "same pre-encoded real dog condition; TE not repeated or included",
+  "comparison": {
+    "merge_native_seconds": [
+      26.505,
+      26.368,
+      26.456,
+      26.594
+    ],
+    "bypass_native_seconds": 24.662,
+    "scope": "single candidate versus ordered same-case observations; not validated service gain"
+  },
+  "times_seconds": {
+    "native_request": 24.662,
+    "sampler_observed": 21.9396654,
+    "controller_whole": 55.58572410000488,
+    "latest_inferrsi_executor": 55.691023399995174,
+    "asset_full_sha_by_asset": {
+      "original-dit": 18.97822809999343,
+      "video-vae": 1.519046499975957,
+      "audio-vae": 0.3896110000205226,
+      "turbo-v4-step600-ema": 0.41228920000139624
+    },
+    "source_verification": 0.3080744,
+    "service_spawn_to_dynamic_confirmed": 8.224226100021042,
+    "native_schema_check": 0.2372410999960266,
+    "post_to_artifact_received": 25.064170900033787,
+    "owned_service_cleanup": 0.0508622,
+    "nodes": {
+      "6": {
+        "class": "UNETLoader",
+        "observed_wall_seconds": 0.128181,
+        "cached": false
+      },
+      "11": {
+        "class": "VAELoader",
+        "observed_wall_seconds": 0.2278866,
+        "cached": false
+      },
+      "24": {
+        "class": "VAELoader",
+        "observed_wall_seconds": 0.0567497,
+        "cached": false
+      },
+      "148": {
+        "class": "MiniMaxH3SigmaShift",
+        "observed_wall_seconds": 0.0003299,
+        "cached": false
+      },
+      "15": {
+        "class": "RandomNoise",
+        "observed_wall_seconds": 0.0003303,
+        "cached": false
+      },
+      "17": {
+        "class": "KSamplerSelect",
+        "observed_wall_seconds": 0.0002628,
+        "cached": false
+      },
+      "9": {
+        "class": "BasicScheduler",
+        "observed_wall_seconds": 0.0015437,
+        "cached": false
+      },
+      "16": {
+        "class": "BasicGuider",
+        "observed_wall_seconds": 0.0004096,
+        "cached": false
+      },
+      "14": {
+        "class": "SamplerCustomAdvanced",
+        "observed_wall_seconds": 21.9396654,
+        "cached": false
+      },
+      "10": {
+        "class": "VAEDecode",
+        "observed_wall_seconds": 1.4053883,
+        "cached": false
+      },
+      "23": {
+        "class": "VAEDecodeAudio",
+        "observed_wall_seconds": 0.5165622,
+        "cached": false
+      },
+      "91": {
+        "class": "CreateVideo",
+        "observed_wall_seconds": 0.0006439,
+        "cached": false
+      },
+      "92": {
+        "class": "SaveVideo",
+        "observed_wall_seconds": 0.3485807,
+        "cached": false
+      },
+      "1001": {
+        "class": "ConditioningLoader",
+        "observed_wall_seconds": 0.0005192,
+        "cached": false
+      },
+      "1002": {
+        "class": "EmptyMiniMaxH3LatentAV",
+        "observed_wall_seconds": 0.0041008,
+        "cached": false
+      },
+      "1100": {
+        "class": "LoraLoaderBypassModelOnly",
+        "observed_wall_seconds": 0.0207421,
+        "cached": false
+      }
+    },
+    "pure_gpu_compute": null
+  },
+  "resources": {
+    "owned_rss_sample_peak_bytes": 2825654272,
+    "owned_private_sample_peak_bytes": 13143871488,
+    "whole_board_used_sample_peak_bytes": 10864295936,
+    "torch_allocator_peak_bytes": null,
+    "native_adapter_payload_bytes": 779792384
+  },
+  "native_route": {
+    "status": "native_bypass_route_observed",
+    "claim": "INCONCLUSIVE",
+    "quality_verified": false,
+    "performance_gain_claim": false,
+    "stage_sha256": "96d6e47e3b762c7baab17e66a0c81b185454a9698771147f33dbb53e0a13250e",
+    "evidence_sha256": "20a48e8319f66d102903e287e6464c0bdab174d0ca35abece15dc4af6d661c90",
+    "counts": {
+      "bypass_loader_calls": 1,
+      "create_calls": 1,
+      "created_unique_hooks": 259,
+      "injected_unique_hooks": 259,
+      "forward_unique_hooks": 259,
+      "bypass_forward_calls": 1012,
+      "model_calls": 4,
+      "regular_weight_patch_keys": 0,
+      "input_regular_weight_patch_keys": 0,
+      "loader_add_patches_calls": 0,
+      "native_call_errors": 0,
+      "native_eject_calls_observed": 259
+    },
+    "diagnostics": [],
+    "scope": "Native route evidence; numerical/media quality and useful speed remain separate."
+  },
+  "cleanup": {
+    "executor": true,
+    "controller": true,
+    "diagnostics": []
+  },
+  "sources": {
+    "control_sha256": "950dbd7e004c74a428a227c1a66b395613b5cf60f8d1a42b345dc21854d91b3a",
+    "controller_sha256": "ac42010416dd51fb35d1cfbefbace2bdb0551ce2ef2f51cc9fe9c9117d23cfad",
+    "executor_sha256": "e3efbb31536802dfa704fb47650be1cbf5359e033191c5546a15c244f8ce40e3",
+    "events_sha256": "6dbf05419f23599942b30efc42c8329b0a082cf3675e783f385c4c1be3836f07",
+    "resources_sha256": "62d2ccaf9f694dec4c848807ac146144171518cc226dad261997e6e58a5fa8c7",
+    "graph_sha256": "41775d634e694b477f38db0fc98770b32c19ca17eb0195652be134bce6f704bc"
+  },
+  "artifact": {
+    "relative_to_run": "output\\novel-dog\\turbo-native-4_00001_.mp4",
+    "bytes": 710613,
+    "sha256": "d85427732ea9e7aeb47b6f66cbf9c06d7a3b2c174b774ef0688e19315401efb3"
+  },
+  "measurement_caveats": [
+    "Node timing is receiver wall including loading/offload/transport, not pure GPU.",
+    "Controller includes full asset hashing, startup and cleanup; no 5s IO idle window here. Do not directly claim controller savings against IO observation runs.",
+    "This candidate has no IO observer, no claim about disk-read reduction.",
+    "Different math from weight merge; cross-model RGB/PCM equality is not a quality requirement.",
+    "Native eject does not guarantee adapter CUDA storage release; whole Job exit is required and verified."
+  ],
+  "media": "pending separate full structural check and static review"
+}

@@ -6,7 +6,31 @@ Experimental preview for an **existing ComfyUI installation**. The default is **
 
 中文：这是面向 RTX 5070 的 H3 运行与实验工具。首版只提供一个配置：连接已有 ComfyUI，输入提示词，生成约 3 秒视频并保存耗时。请先看下面的准备与运行步骤。
 
-## See the output — RTX 5070 12GB
+## Latest recorded results — 2026-11-26
+
+**Same dog scene, same seed, five configurations on RTX 5070 12GB / 32GB RAM.** These are existing generated outputs, not a new release benchmark.
+
+[![Original H3 50 steps / Turbo4 native merge / Turbo4 native bypass at six matching frames](docs/assets/showcase/2026-11-26/contact.png)](docs/experiments/2026-11-26-rtx5070/README.md)
+
+[Original H3 INT8, 50 steps](https://github.com/congw729/InferRSI-MiniMax-H3/raw/refs/heads/main/docs/assets/showcase/2026-11-26/original-50.mp4) · [Turbo INT8 merge, 4 steps](https://github.com/congw729/InferRSI-MiniMax-H3/raw/refs/heads/main/docs/assets/showcase/2026-11-26/turbo-native-4.mp4) · [Turbo INT8 merge, 3 steps](https://github.com/congw729/InferRSI-MiniMax-H3/raw/refs/heads/main/docs/assets/showcase/2026-11-26/turbo-native-3.mp4) · [Turbo INT8 bypass, 4 steps](https://github.com/congw729/InferRSI-MiniMax-H3/raw/refs/heads/main/docs/assets/showcase/2026-11-26/int8-bypass-4.mp4) · [FastH3 Trim NVFP4, 8 steps](https://github.com/congw729/InferRSI-MiniMax-H3/raw/refs/heads/main/docs/assets/showcase/2026-11-26/trim-8.mp4)
+
+| Configuration | Generation request (s) | Experiment total (s) |
+| --- | ---: | ---: |
+| Original unpruned H3 INT8 ConvRot, 50 steps | 231.921 | 263.513 |
+| Same H3 + Turbo v4 EMA, 4 steps, native merge | 26.505 | 57.926 |
+| Same H3 + Turbo v4 EMA, 3 steps, native merge | 21.152 | 52.540 |
+| Same H3 + Turbo v4 EMA, 4 steps, native bypass | 24.662 | 55.586 |
+| FastH3 Trim NVFP4, 8 steps, pruned/distilled | 9.516 | 27.362 |
+
+ComfyUI v0.43.0; 384 × 256, 73 frames at 24 fps (~3.04 s), seed `424242`, generated audio, original 36-layer INT8 video VAE. All five requests reuse the same pre-encoded text condition: **both timing columns exclude text encoding**. Request = graph execution through saving; experiment total also includes verification/startup/cleanup. Do not add the columns. Each row uses a separate service; weight hashing pre-read files, so these are not cold-file-cache measurements.
+
+**One scene/seed and one main observation per configuration; quality and service performance remain INCONCLUSIVE.** The unpruned reference is INT8, not BF16. Bypass changes arithmetic and framing; Turbo3/Trim also show visible differences. Static review is complete, full-motion/audio quality review is not. NVFP4 bypass has not been run. The quick-start remains Trim8; these research configurations are not additional bundled presets.
+
+[Full configuration, prompt, stage timings, memory and evidence](docs/experiments/2026-11-26-rtx5070/README.md) · [Machine-readable results](docs/experiments/2026-11-26-rtx5070/summary.json) · [Four-recipe contact sheet](docs/assets/showcase/2026-11-26/all-recipes-contact.png)
+
+中文：最新结果已补齐同场景视频、各阶段耗时和内存记录。Turbo4 旁路单次生成请求约 24.66 秒，原版 INT8 50 步约 231.92 秒；两者画质尚未确认等价，耗时也不包含文本编码。这里只更新结果归档，没有改快速体验默认配置。
+
+## Earlier recorded output — RTX 5070 12GB
 
 **Same prompt, same seed, five model/step settings.** These are real generated outputs from our recorded local runs.
 
@@ -48,6 +72,8 @@ Original = unpruned H3 FL2VA with INT8 ConvRot weights. Turbo adds **v4 step600 
 **Actual integration and results:** [trial launcher](experiments/comfyui/rtx5070-12gb/2026-10-31-speed-quality-search/tools/run_profile_v3.py), [Trim 8/6 comparison adapter](experiments/comfyui/rtx5070-12gb/2026-10-31-speed-quality-search/agents/rsi-pair/rsi_pair_v2.py) and [recorded results](experiments/comfyui/rtx5070-12gb/2026-10-31-speed-quality-search/results/Q33-READONLY-SUMMARY-v8.json); [headroom comparison adapter](experiments/comfyui/rtx5070-12gb/2026-10-31-speed-quality-search/agents/headroom-rsi-pair/headroom_rsi_pair_v1.py) and [actual-run review](experiments/comfyui/rtx5070-12gb/2026-10-31-speed-quality-search/agents/headroom-rsi-pair/ACTUAL-REVIEW-v1.json).
 
 These comparisons supported configuration decisions together with project-level quality screening: for example, we kept Trim 8 as the balanced candidate after observing artifacts in Trim 6. Candidate design and visual review remained human/agent work. **ComfyUI / PyTorch / CUDA performed inference**; H3-specific scripts measured resources and checked numerical/media outputs. The speed changes shown above come from those model and runtime configurations, not a measured speedup caused by InferRSI itself. See the [research report](experiments/comfyui/rtx5070-12gb/2026-10-31-speed-quality-search/REPORT.zh-CN.txt) for the observations and limitations.
+
+The [2026-11-26 comparison](docs/experiments/2026-11-26-rtx5070/README.md#where-inferrsi-was-used) also used a fixed newer InferRSI executor, owned-process cleanup and the official external-evidence report path. Its records retain incomplete identity and INCONCLUSIVE quality/performance; this was not a benchmark showing that an InferRSI upgrade accelerated inference.
 
 **The quick-start client is standalone and does not require installing InferRSI.** The archived research integrations show how it was used during development; they are not additional one-command launchers.
 

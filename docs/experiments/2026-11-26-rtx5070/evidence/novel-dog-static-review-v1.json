@@ -1,0 +1,31 @@
+{
+  "schema": "h3-novel-dog-independent-static-review/v1",
+  "media_result_sha256": "fd501ff16423ffdb76168fcf0c7095639fc3c7a1d680559a924d2d64c80fcb61",
+  "contact_sha256": "166d86904bd1177234919f582d1f20eb6d2bd5fb5a7b38b18991a91f4ea0b16c",
+  "method": "Actual view_image of the frozen comparison contact; six frames per recipe, all four columns.",
+  "sample_frame_indices": [
+    0,
+    14,
+    29,
+    43,
+    58,
+    72
+  ],
+  "full_motion_viewed": false,
+  "audio_listened": false,
+  "perceptual_verdict": "INCONCLUSIVE",
+  "performance_verdict": "INCONCLUSIVE",
+  "observations": [
+    "All four columns retain an identifiable single golden-retriever subject in the sampled frames; no obvious whole-subject collapse was visible at this sampling density.",
+    "Turbo4 and Turbo3 have broadly similar framing and log/tree placement but differ in pose and local fur/limb appearance.",
+    "Turbo3 frame58 (2.417 seconds) shows a pale pink-white foreleg region and blurred boundary that warrants motion review; one still does not establish an anatomical failure.",
+    "Trim uses lighter fur appearance and remains over the log at the last sampled frame, while the other recipes have progressed further beyond it.",
+    "Occlusion and reappearance are visible in the sampled sequence; continuity, exact anatomy through occlusion, camera lock, flicker and natural audio require full playback."
+  ],
+  "quality_limits": [
+    "Six frames cannot certify smooth motion or rule out brief artifacts.",
+    "No audio quality claim.",
+    "Different recipes alter more than step count.",
+    "No universal quality ranking or adoption decision from this review."
+  ]
+}

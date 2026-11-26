@@ -1,0 +1,217 @@
+{
+  "schema": "h3-public-observation-summary/v1",
+  "experiment_date": "2026-11-26",
+  "quality_verdict": "INCONCLUSIVE",
+  "performance_verdict": "INCONCLUSIVE",
+  "case": "novel-dog-log-occlusion",
+  "prompt": "A golden retriever runs from left to right and jumps over a low fallen log in a grassy park. A thin tree trunk briefly occludes its body during the jump. Locked medium-wide side view, soft daylight, natural fur. Rustling grass and soft paw footsteps, no music or speech.",
+  "prompt_sha256": "40deb9d77bf1d8268c305fad61094922e11a554b1454789b7173a9ed4b2f8bcd",
+  "shape": {
+    "width": 384,
+    "height": 256,
+    "frames": 73,
+    "fps": 24,
+    "seed": 424242
+  },
+  "conditioning_sha256": "8ca9e72c9906c8b5687b2d2453cdffeb2ad5cf14351f8ff0a554fc7f3e3d3028",
+  "shared_text_encoding": {
+    "status": "completed_separately",
+    "outer_result_sha256": "791076655a7cbc89396fae17e6abd2a857c54bfb9bb993a7cd6db3c759e1b9d7",
+    "controller_result_sha256": "153de70b77fa6765dca4aaa04d85c20cdc8f4bd9afb868f00081cbbd8b17a422",
+    "controller_wall_seconds": 24.565796400012914,
+    "outer_wall_seconds": 25.047312599956058,
+    "nodes": [
+      {
+        "node": "13",
+        "class_type": "CLIPLoader",
+        "observed_wall_seconds": 0.7702217,
+        "cached": false
+      },
+      {
+        "node": "11",
+        "class_type": "VAELoader",
+        "observed_wall_seconds": 0.2417296,
+        "cached": false
+      },
+      {
+        "node": "104",
+        "class_type": "MiniMaxH3ImageToVideo",
+        "observed_wall_seconds": 3.5701702,
+        "cached": false
+      },
+      {
+        "node": "1001",
+        "class_type": "SaveConditioning",
+        "observed_wall_seconds": 0.0037451,
+        "cached": false
+      }
+    ],
+    "cleanup": {
+      "outer_cleanup_verified": true,
+      "worker_thread_exited": true,
+      "controller_owned_root_exited": true,
+      "controller_job_close_requested": true,
+      "controller_cleanup_diagnostics_empty": true
+    }
+  },
+  "models": [
+    {
+      "id": "trim-dit",
+      "filename": "fastvideo_fasth3_trim_8step_nvfp4.safetensors",
+      "source_repo": "FastVideo/FastVideo-FastH3-Trim-Comfy",
+      "revision": "f66c13dc17391dd4da99242a407918b92bf7d5fc",
+      "sha256": "748b2bcc9c4b7bf7b23406987b42d4ac40362070c164cf11092482be6a863455"
+    },
+    {
+      "id": "text-encoder",
+      "filename": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+      "source_repo": "Comfy-Org/MiniMax-H3",
+      "revision": "e5eb578a89295337b8ff433a035929ce0279e0b6",
+      "sha256": "35a88d51044231fe332301d7a62aa81e3f2cba62febeb446e2c1e3e0ef76f2c6"
+    },
+    {
+      "id": "video-vae",
+      "filename": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "source_repo": "Comfy-Org/MiniMax-H3",
+      "revision": "e5eb578a89295337b8ff433a035929ce0279e0b6",
+      "sha256": "52a2c8c73583c86e4f41cdcce3a6ad0ea562987bc0bf3d60a0cef5f5c8e60c0e"
+    },
+    {
+      "id": "audio-vae",
+      "filename": "minimax_h3_audio_vae_fp32.safetensors",
+      "source_repo": "Comfy-Org/MiniMax-H3",
+      "revision": "e5eb578a89295337b8ff433a035929ce0279e0b6",
+      "sha256": "8e505d95dd1561d47abd43d4238fd40d9bb1ae9e147ed0a4cba778d76ae4db48"
+    },
+    {
+      "id": "original-dit",
+      "filename": "minimax_h3_fl2va_int8_convrot.safetensors",
+      "source_repo": "Comfy-Org/MiniMax-H3",
+      "revision": "e5eb578a89295337b8ff433a035929ce0279e0b6",
+      "sha256": "7ad4c73e6e378b822ffd1629f27f632d3787d95f5e468e3af958f98c58df96a5"
+    },
+    {
+      "id": "turbo-lora",
+      "filename": "minimax_h3_turbo_v4_step600_ema.safetensors",
+      "source_repo": "larryvrh/MiniMax-H3-Turbo-Lora",
+      "revision": "7b7ac96b0616100db75ea285090210c3ddf37c04",
+      "sha256": "5f3a626cd72c93a8b9318d6760c510bc5092d2ab13aaba1f932c5bab07a416d3"
+    }
+  ],
+  "rows": [
+    {
+      "id": "original-50",
+      "steps": 50,
+      "native_request_seconds": 231.921,
+      "sampler_observed_seconds": 229.2725466,
+      "video_decode_observed_seconds": 1.3602528,
+      "audio_decode_observed_seconds": 0.5160841,
+      "save_observed_seconds": 0.3370715,
+      "controller_seconds": 263.51253410003847,
+      "full_asset_sha_seconds": 20.873392600000003,
+      "service_startup_seconds": 9.2947875,
+      "owned_rss_sample_peak_bytes": 2841964544,
+      "owned_private_sample_peak_bytes": 13129523200,
+      "whole_board_used_sample_peak_bytes": 10856955904,
+      "artifact": {
+        "bytes": 549289,
+        "sha256": "f43768114e3622d5dfa22885a05d7cbe42f6857488698d0100a110f9699043ac"
+      },
+      "source": "evidence/novel-dog-video-progress-v1.json",
+      "video": "../../assets/showcase/2026-11-26/original-50.mp4"
+    },
+    {
+      "id": "turbo-native-4",
+      "steps": 4,
+      "native_request_seconds": 26.505,
+      "sampler_observed_seconds": 23.7895858,
+      "video_decode_observed_seconds": 1.4102539,
+      "audio_decode_observed_seconds": 0.4999139,
+      "save_observed_seconds": 0.3551785,
+      "controller_seconds": 57.92616979999002,
+      "full_asset_sha_seconds": 21.385821,
+      "service_startup_seconds": 8.2199236,
+      "owned_rss_sample_peak_bytes": 2926759936,
+      "owned_private_sample_peak_bytes": 13286899712,
+      "whole_board_used_sample_peak_bytes": 10882121728,
+      "artifact": {
+        "bytes": 676858,
+        "sha256": "0850e3630bb8d6eab276222c22bce8ab464fcc1a1162aba5ea3cffb858f7c9c4"
+      },
+      "source": "evidence/novel-dog-video-progress-v1.json",
+      "video": "../../assets/showcase/2026-11-26/turbo-native-4.mp4"
+    },
+    {
+      "id": "turbo-native-3",
+      "steps": 3,
+      "native_request_seconds": 21.152,
+      "sampler_observed_seconds": 18.5054183,
+      "video_decode_observed_seconds": 1.3485477,
+      "audio_decode_observed_seconds": 0.4938572,
+      "save_observed_seconds": 0.3507869,
+      "controller_seconds": 52.53974569996353,
+      "full_asset_sha_seconds": 21.3214765,
+      "service_startup_seconds": 8.2254215,
+      "owned_rss_sample_peak_bytes": 2936991744,
+      "owned_private_sample_peak_bytes": 13219987456,
+      "whole_board_used_sample_peak_bytes": 10882121728,
+      "artifact": {
+        "bytes": 651724,
+        "sha256": "437091aa35d673c26e1c2927d23d1ba123ef2edef8a86a42db1f515f5051d5aa"
+      },
+      "source": "evidence/novel-dog-video-progress-v1.json",
+      "video": "../../assets/showcase/2026-11-26/turbo-native-3.mp4"
+    },
+    {
+      "id": "int8-bypass-4",
+      "steps": 4,
+      "native_request_seconds": 24.662,
+      "sampler_observed_seconds": 21.9396654,
+      "video_decode_observed_seconds": 1.4053883,
+      "audio_decode_observed_seconds": 0.5165622,
+      "save_observed_seconds": 0.3485807,
+      "controller_seconds": 55.58572410000488,
+      "full_asset_sha_seconds": 21.299174799991306,
+      "service_startup_seconds": 8.224226100021042,
+      "owned_rss_sample_peak_bytes": 2825654272,
+      "owned_private_sample_peak_bytes": 13143871488,
+      "whole_board_used_sample_peak_bytes": 10864295936,
+      "artifact": {
+        "bytes": 710613,
+        "sha256": "d85427732ea9e7aeb47b6f66cbf9c06d7a3b2c174b774ef0688e19315401efb3"
+      },
+      "source": "evidence/int8-bypass-progress-v1.json",
+      "video": "../../assets/showcase/2026-11-26/int8-bypass-4.mp4"
+    },
+    {
+      "id": "trim-8",
+      "steps": 8,
+      "native_request_seconds": 9.516,
+      "sampler_observed_seconds": 7.1718639,
+      "video_decode_observed_seconds": 1.0429311,
+      "audio_decode_observed_seconds": 0.39992,
+      "save_observed_seconds": 0.3383504,
+      "controller_seconds": 27.36173579999013,
+      "full_asset_sha_seconds": 8.7011372,
+      "service_startup_seconds": 7.2361508,
+      "owned_rss_sample_peak_bytes": 5463953408,
+      "owned_private_sample_peak_bytes": 14571634688,
+      "whole_board_used_sample_peak_bytes": 10708058112,
+      "artifact": {
+        "bytes": 684301,
+        "sha256": "8598e9db3887b51487c4603943430b16917bfd7f7d1a2c2c12bdb4a9f0dd798d"
+      },
+      "source": "evidence/novel-dog-video-progress-v1.json",
+      "video": "../../assets/showcase/2026-11-26/trim-8.mp4"
+    }
+  ],
+  "limits": [
+    "One scene, seed and main observation per recipe; no same-quality speedup acceptance.",
+    "Reused text conditioning; video timings exclude TE.",
+    "Fresh services and cache-none; weight SHA pre-read, OS file cache not flushed.",
+    "Node times are observed wall intervals, not pure GPU; intervals overlap.",
+    "Whole-board GPU includes other apps; allocator peak unknown.",
+    "Metadata-only NVFP4 bypass is not executable and has no generated video.",
+    "Public quick-start remains Trim8; this package is a result archive, not new launchers."
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schema": "h3-reserve-bypass-actual-export-check/v1",
+  "checked_at_utc": "2026-11-25T21:29:57.097824+00:00",
+  "old_campaign_files_unchanged": 35,
+  "new_campaign_files": 14,
+  "new_candidates": [
+    {
+      "candidate_id": "novel-dog-reserve2-b2",
+      "identity_state": "incomplete",
+      "metric_count": 20,
+      "record_ref": {
+        "path": "records/a67d7ff2a3bbafce736a4c65b9d4264dceb310574132eee7dfd28ac0ba22c3ac.json",
+        "sha256": "a67d7ff2a3bbafce736a4c65b9d4264dceb310574132eee7dfd28ac0ba22c3ac"
+      }
+    },
+    {
+      "candidate_id": "novel-dog-reserve3-a2",
+      "identity_state": "incomplete",
+      "metric_count": 20,
+      "record_ref": {
+        "path": "records/bb02bbbd23312f72aeddfdd99fd9e5e46e290bb7d8428938b618525e3ad86392.json",
+        "sha256": "bb02bbbd23312f72aeddfdd99fd9e5e46e290bb7d8428938b618525e3ad86392"
+      }
+    },
+    {
+      "candidate_id": "novel-dog-int8-bypass4",
+      "identity_state": "incomplete",
+      "metric_count": 20,
+      "record_ref": {
+        "path": "records/52e46e20329465ba0f0d7c47ba8cd422b17daa6285e4d5119d2dd70f4567f74b.json",
+        "sha256": "52e46e20329465ba0f0d7c47ba8cd422b17daa6285e4d5119d2dd70f4567f74b"
+      }
+    }
+  ],
+  "all_new_reference_states_present": true,
+  "native_run_id": null,
+  "quality_verdict": "INCONCLUSIVE",
+  "performance_verdict": "INCONCLUSIVE",
+  "model_dispatches": 0,
+  "media_decodes": 0,
+  "html": {
+    "path": "reports/inferrsi-dashboard.reserve-bypass-v1.html",
+    "bytes": 1205970,
+    "sha256": "bc5214119121e979bd9c1fe341f9ce684e017481e37ded34e28462d64d3af615"
+  },
+  "html_under_2MiB": true,
+  "privacy": {
+    "text_files_scanned": 23,
+    "rules": [
+      "absolute_windows",
+      "private_posix",
+      "credential_assignment",
+      "current_account",
+      "current_host"
+    ],
+    "findings": [],
+    "scope": "Heuristic full-text scan of all new publication files; raw private receipts/logs and local negative-test validator excluded. Standard HTTP SVG namespaces are not Windows paths."
+  },
+  "whole_board_gpu_peak_not_exported": true,
+  "controller_scope_asymmetry_explicit": true
+}

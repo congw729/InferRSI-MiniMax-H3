@@ -1,0 +1,21 @@
+{
+  "schema": "h3-nvfp4-bypass-counter-cpu/v1",
+  "synthetic_only": true,
+  "cpu_gates_completed": 4,
+  "gates": [
+    "Original calls exactly once; returned objects unchanged",
+    "Native exception preserved when sink also fails",
+    "Observer metadata error is diagnostic and preserves native result",
+    "Outside sampler scope native executes without counting or publication"
+  ],
+  "actual_native_dispatch_verified": false,
+  "native_source_API_backend_binding": "pending",
+  "composed_with_bypass_hooks": false,
+  "model_runner_created": false,
+  "torch_imported": false,
+  "model_dispatches": 0,
+  "network_requests": 0,
+  "quality": "INCONCLUSIVE",
+  "performance": "INCONCLUSIVE",
+  "core_sha256": "23709b13d38a0657042b3c9139356e877d3b0ace0fe7d218e66be4d0d6e7683d"
+}

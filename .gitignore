@@ -41,3 +41,12 @@ venvs/
 !/docs/assets/showcase/bounce-audio-poster.png
 !/docs/assets/showcase/hands-face-mug-comparison.mp4
 !/docs/assets/showcase/hands-face-mug-poster.png
+
+# Explicitly reviewed 2026-11-26 recorded output copies.
+!/docs/assets/showcase/2026-11-26/contact.png
+!/docs/assets/showcase/2026-11-26/all-recipes-contact.png
+!/docs/assets/showcase/2026-11-26/original-50.mp4
+!/docs/assets/showcase/2026-11-26/turbo-native-4.mp4
+!/docs/assets/showcase/2026-11-26/turbo-native-3.mp4
+!/docs/assets/showcase/2026-11-26/int8-bypass-4.mp4
+!/docs/assets/showcase/2026-11-26/trim-8.mp4

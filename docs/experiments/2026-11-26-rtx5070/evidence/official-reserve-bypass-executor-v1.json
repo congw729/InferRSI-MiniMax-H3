@@ -1,0 +1,13 @@
+{
+  "schema": "h3-reserve-bypass-export-process/v1",
+  "status": "completed",
+  "returncode": 0,
+  "cleanup_verified": true,
+  "process_started_at": "2026-11-25T21:28:33.378450Z",
+  "process_ended_at": "2026-11-25T21:28:33.673195Z",
+  "elapsed_seconds": 0.3119999999762513,
+  "private_execution_sha256": "e917598e2a0772205c642edce8c10df9e7c151eda27e2c9ca8366e44d7ba91e3",
+  "latest_IR_source_sha256": "b862f4d67d71d087449ce16c0c97dbc9e39d849401b825d3ea5eaeb675e8b792",
+  "model_dispatches": 0,
+  "media_decodes": 0
+}

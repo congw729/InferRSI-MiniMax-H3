@@ -1,0 +1,250 @@
+{
+  "source_sha256": "fd501ff16423ffdb76168fcf0c7095639fc3c7a1d680559a924d2d64c80fcb61",
+  "media_result": {
+    "schema": "h3-novel-dog-media-review/v1",
+    "status": "structure_complete_review_pending",
+    "claim": "INCONCLUSIVE",
+    "structure_verdict": "PASS",
+    "perceptual_verdict": "INCONCLUSIVE",
+    "performance_verdict": "INCONCLUSIVE",
+    "model_dispatches": 0,
+    "gate_sha256": "a99b12c2aa168158656d45fdc2801f24e6b79f5ac9e33057920a4a4a09bffd50",
+    "execution_freeze_sha256": "d167116402001c669df0f6d23d458582b083fcf2ad3ddcb72ca2d08e7c449ad4",
+    "actual_receipts_sha256": "726ca930a916183bbf96c0a27ee9e27b37f6c655fd12d6759a5b83ea633877ea",
+    "case": "novel-dog-log-occlusion",
+    "prompt_sha256": "40deb9d77bf1d8268c305fad61094922e11a554b1454789b7173a9ed4b2f8bcd",
+    "conditioning_sha256": "8ca9e72c9906c8b5687b2d2453cdffeb2ad5cf14351f8ff0a554fc7f3e3d3028",
+    "columns": [
+      {
+        "recipe": "original-50",
+        "source_receipt_sha256": "488ebb90d075344e2c59ff4e386f3e7646134dbd195153119916a7f22c494d11",
+        "outer_receipt_sha256": "5b3faf2588b4c0650269d3a814cd711c7c8a28256637932662d7960efedbc62c",
+        "source_artifact": {
+          "relative_to_run": "output\\novel-dog\\original-50_00001_.mp4",
+          "bytes": 549289,
+          "sha256": "f43768114e3622d5dfa22885a05d7cbe42f6857488698d0100a110f9699043ac"
+        },
+        "history_sha256": "2c814dfbe8e2345006e34d6ba6dc6170a278f0162495ac10b5e54d9ce5e2dbef",
+        "timing_sha256": "d35b081ee96c35a41f6a58f8d404b3c1d1f4e3d1c1a7707a12dd164e14940715",
+        "native_video_request_seconds": 231.921,
+        "sampler_observed_wall_seconds": 229.2725466,
+        "decoded": {
+          "source_sha256": "f43768114e3622d5dfa22885a05d7cbe42f6857488698d0100a110f9699043ac",
+          "rgb_sha256": "d0af9d546116788cef31f5d15dcaaed7187e378efde9ef5792ca52839820bcd6",
+          "video_timeline_sha256": "197946269366394c46c284a4cda1f988d9dc0b6903d70765f6f8b0e2c895f55b",
+          "pcm_sha256": "b3c072acf2d40714d55b05d4512f148ff13878fc45bcb1c40a4abe2119d6b74b",
+          "audio_timeline_sha256": "eb2173ad849abcde32f4fafe998528685c2b7839854bc3a5b47fee0616df528b",
+          "audio_format": {
+            "native_format": "fltp",
+            "native_dtype": "<f4",
+            "native_planar": true,
+            "layout": "stereo",
+            "channel_order": [
+              "FL",
+              "FR"
+            ],
+            "rate": 32000,
+            "canonical_layout": "sample-major interleaved",
+            "canonical_dtype": "<f4"
+          },
+          "video_frames": 73,
+          "audio_samples": 97334,
+          "full_demux_eof": true,
+          "input_unchanged": true
+        }
+      },
+      {
+        "recipe": "turbo-native-4",
+        "source_receipt_sha256": "f54da62adad357009b1a2705b3360d164fd039846eb2b14ccb451336d0eafeb0",
+        "outer_receipt_sha256": "ae170d5b709834dc9acbb40c72c1039a6100d4aea5769e78ad7bf72638c6ecd9",
+        "source_artifact": {
+          "relative_to_run": "output\\novel-dog\\turbo-native-4_00001_.mp4",
+          "bytes": 676858,
+          "sha256": "0850e3630bb8d6eab276222c22bce8ab464fcc1a1162aba5ea3cffb858f7c9c4"
+        },
+        "history_sha256": "b9ffa2e398c41e6595aaf0eb80786c78ab74fab84e1ee9909c3a8f674b805763",
+        "timing_sha256": "23f4e2219a96330ee06fb80a28dd85b8ece91b8a907ff6627826827ef003c187",
+        "native_video_request_seconds": 26.505,
+        "sampler_observed_wall_seconds": 23.7895858,
+        "decoded": {
+          "source_sha256": "0850e3630bb8d6eab276222c22bce8ab464fcc1a1162aba5ea3cffb858f7c9c4",
+          "rgb_sha256": "d6a54e521ac4d906195337b3c1db2bf8977477f52c3644b5b2c6a7e5cd357971",
+          "video_timeline_sha256": "197946269366394c46c284a4cda1f988d9dc0b6903d70765f6f8b0e2c895f55b",
+          "pcm_sha256": "44746662c8bc4e083aa1a49d15393c0bb819820fe8a1c06136791304c7e4ebe2",
+          "audio_timeline_sha256": "eb2173ad849abcde32f4fafe998528685c2b7839854bc3a5b47fee0616df528b",
+          "audio_format": {
+            "native_format": "fltp",
+            "native_dtype": "<f4",
+            "native_planar": true,
+            "layout": "stereo",
+            "channel_order": [
+              "FL",
+              "FR"
+            ],
+            "rate": 32000,
+            "canonical_layout": "sample-major interleaved",
+            "canonical_dtype": "<f4"
+          },
+          "video_frames": 73,
+          "audio_samples": 97334,
+          "full_demux_eof": true,
+          "input_unchanged": true
+        }
+      },
+      {
+        "recipe": "turbo-native-3",
+        "source_receipt_sha256": "edbfd33e3b31c5e08d6e4c663f879978f6dcca4985de83fcef53589e29619615",
+        "outer_receipt_sha256": "ad099349331211a2874ac1129ccd23ded3fd069f433897eaaada78a434154d71",
+        "source_artifact": {
+          "relative_to_run": "output\\novel-dog\\turbo-native-3_00001_.mp4",
+          "bytes": 651724,
+          "sha256": "437091aa35d673c26e1c2927d23d1ba123ef2edef8a86a42db1f515f5051d5aa"
+        },
+        "history_sha256": "4296149ae1ac7b39c148bf882e382244738a3a4294eb3179cbecc160e429a335",
+        "timing_sha256": "c86fcd9cf4e107ed11683d4859a1a7aa01fee9e9e87659761032f230e78a1455",
+        "native_video_request_seconds": 21.152,
+        "sampler_observed_wall_seconds": 18.5054183,
+        "decoded": {
+          "source_sha256": "437091aa35d673c26e1c2927d23d1ba123ef2edef8a86a42db1f515f5051d5aa",
+          "rgb_sha256": "f7a8001f480632859a77e6d8b7819089036e8395f2305e29dd404573f96d332f",
+          "video_timeline_sha256": "197946269366394c46c284a4cda1f988d9dc0b6903d70765f6f8b0e2c895f55b",
+          "pcm_sha256": "da4c8c00a123ba5dbdf2fad131158558bb48247fb812ef1fad3f60984f2bde84",
+          "audio_timeline_sha256": "eb2173ad849abcde32f4fafe998528685c2b7839854bc3a5b47fee0616df528b",
+          "audio_format": {
+            "native_format": "fltp",
+            "native_dtype": "<f4",
+            "native_planar": true,
+            "layout": "stereo",
+            "channel_order": [
+              "FL",
+              "FR"
+            ],
+            "rate": 32000,
+            "canonical_layout": "sample-major interleaved",
+            "canonical_dtype": "<f4"
+          },
+          "video_frames": 73,
+          "audio_samples": 97334,
+          "full_demux_eof": true,
+          "input_unchanged": true
+        }
+      },
+      {
+        "recipe": "trim-8",
+        "source_receipt_sha256": "8d20c80e0f9cdcb6d960597d5d19e7926bdf7bbe6705836b759f98d8e12f9991",
+        "outer_receipt_sha256": "ad35ba7626e1387f68e7cce55261724a056ccfb008cb5ea08059f210ff7bd745",
+        "source_artifact": {
+          "relative_to_run": "output\\novel-dog\\trim-8_00001_.mp4",
+          "bytes": 684301,
+          "sha256": "8598e9db3887b51487c4603943430b16917bfd7f7d1a2c2c12bdb4a9f0dd798d"
+        },
+        "history_sha256": "209bad209f6b45f7329133b3a9e237aec13e793be68ce4b2635d58c24e21104a",
+        "timing_sha256": "7fecc50fa189ccf4752c1bec064cb9e6e6563195407dfe83cc9ed144e55cce8d",
+        "native_video_request_seconds": 9.516,
+        "sampler_observed_wall_seconds": 7.1718639,
+        "decoded": {
+          "source_sha256": "8598e9db3887b51487c4603943430b16917bfd7f7d1a2c2c12bdb4a9f0dd798d",
+          "rgb_sha256": "d49523de15763cccf59b2de62f549b13aaa876651fb127d9280a7e2f2ea85d4f",
+          "video_timeline_sha256": "197946269366394c46c284a4cda1f988d9dc0b6903d70765f6f8b0e2c895f55b",
+          "pcm_sha256": "0d97f704e0e95553e6937ebbb78cff57e6dae7bb7330f7dd83d8a8de6d267730",
+          "audio_timeline_sha256": "eb2173ad849abcde32f4fafe998528685c2b7839854bc3a5b47fee0616df528b",
+          "audio_format": {
+            "native_format": "fltp",
+            "native_dtype": "<f4",
+            "native_planar": true,
+            "layout": "stereo",
+            "channel_order": [
+              "FL",
+              "FR"
+            ],
+            "rate": 32000,
+            "canonical_layout": "sample-major interleaved",
+            "canonical_dtype": "<f4"
+          },
+          "video_frames": 73,
+          "audio_samples": 97334,
+          "full_demux_eof": true,
+          "input_unchanged": true
+        }
+      }
+    ],
+    "artifacts": [
+      {
+        "file": "contact.png",
+        "bytes": 2910293,
+        "sha256": "166d86904bd1177234919f582d1f20eb6d2bd5fb5a7b38b18991a91f4ea0b16c"
+      },
+      {
+        "file": "original-50.mp4",
+        "bytes": 549289,
+        "sha256": "f43768114e3622d5dfa22885a05d7cbe42f6857488698d0100a110f9699043ac"
+      },
+      {
+        "file": "review.html",
+        "bytes": 4073,
+        "sha256": "6fd5265cd9ec24c1313a9100b79894881d7c81a01745693b4eaec22c07c52d7a"
+      },
+      {
+        "file": "trim-8.mp4",
+        "bytes": 684301,
+        "sha256": "8598e9db3887b51487c4603943430b16917bfd7f7d1a2c2c12bdb4a9f0dd798d"
+      },
+      {
+        "file": "turbo-native-3.mp4",
+        "bytes": 651724,
+        "sha256": "437091aa35d673c26e1c2927d23d1ba123ef2edef8a86a42db1f515f5051d5aa"
+      },
+      {
+        "file": "turbo-native-4.mp4",
+        "bytes": 676858,
+        "sha256": "0850e3630bb8d6eab276222c22bce8ab464fcc1a1162aba5ea3cffb858f7c9c4"
+      }
+    ],
+    "cross_recipe_structure": [
+      {
+        "recipe": "turbo-native-4",
+        "checks": {
+          "video_timeline_sha256": true,
+          "audio_timeline_sha256": true,
+          "audio_format": true,
+          "video_frames": true,
+          "audio_samples": true
+        }
+      },
+      {
+        "recipe": "turbo-native-3",
+        "checks": {
+          "video_timeline_sha256": true,
+          "audio_timeline_sha256": true,
+          "audio_format": true,
+          "video_frames": true,
+          "audio_samples": true
+        }
+      },
+      {
+        "recipe": "trim-8",
+        "checks": {
+          "video_timeline_sha256": true,
+          "audio_timeline_sha256": true,
+          "audio_format": true,
+          "video_frames": true,
+          "audio_samples": true
+        }
+      }
+    ],
+    "rgb_pcm_equality_required": false,
+    "scope": "Four complete native recipes, not a steps-only causal experiment. Original50/Turbo use full INT8 H3 and Euler/simple shift12/3; Turbo step600 EMA LoRA1.0. Trim8 uses its pruned NVFP4 checkpoint and res_multistep/simple shift10/3; configured VSA min_tokens12288 is not evidence of actual sparse backend dispatch. All reuse original36-layer INT8 video VAE and FP32 audio VAE. TE is counted once separately. No BF16 equivalence or quality/speed gain asserted.",
+    "required_visual_review": [
+      "visible jump over log",
+      "dog anatomy/identity",
+      "occlusion persistence and reappearance",
+      "continuous side-view",
+      "flicker and texture",
+      "natural grass/footstep audio"
+    ],
+    "elapsed_seconds": 0.9225690999883227,
+    "peak_own_rss_bytes": 69246976,
+    "torch_imported": false,
+    "output_bytes": 5476538
+  }
+}

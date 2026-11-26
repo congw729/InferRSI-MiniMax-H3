@@ -1,0 +1,191 @@
+{
+  "schema": "h3-int8-bypass-media-review/v1",
+  "status": "structure_complete_review_pending",
+  "claim": "INCONCLUSIVE",
+  "structure_verdict": "PASS",
+  "quality_verdict": "INCONCLUSIVE",
+  "performance_verdict": "INCONCLUSIVE",
+  "model_dispatches": 0,
+  "media_freeze_sha256": "ba606b1bddef45b50cb1703ee1c9d73443c5129b49283f50a1868d03339f761d",
+  "plan_sha256": "bacd1d641207638bcead09e6d87b1990e8e6cd36342045ed5d33681623845082",
+  "case": "novel-dog-log-occlusion",
+  "columns": [
+    {
+      "recipe": "original-50",
+      "source_result_sha256": "488ebb90d075344e2c59ff4e386f3e7646134dbd195153119916a7f22c494d11",
+      "source_control_sha256": "5b3faf2588b4c0650269d3a814cd711c7c8a28256637932662d7960efedbc62c",
+      "artifact": {
+        "relative_to_run": "output\\novel-dog\\original-50_00001_.mp4",
+        "bytes": 549289,
+        "sha256": "f43768114e3622d5dfa22885a05d7cbe42f6857488698d0100a110f9699043ac"
+      },
+      "native_video_request_seconds": 231.921,
+      "sampler_observed_wall_seconds": 229.2725466,
+      "decoded": {
+        "source_sha256": "f43768114e3622d5dfa22885a05d7cbe42f6857488698d0100a110f9699043ac",
+        "rgb_sha256": "d0af9d546116788cef31f5d15dcaaed7187e378efde9ef5792ca52839820bcd6",
+        "video_timeline_sha256": "197946269366394c46c284a4cda1f988d9dc0b6903d70765f6f8b0e2c895f55b",
+        "pcm_sha256": "b3c072acf2d40714d55b05d4512f148ff13878fc45bcb1c40a4abe2119d6b74b",
+        "audio_timeline_sha256": "eb2173ad849abcde32f4fafe998528685c2b7839854bc3a5b47fee0616df528b",
+        "audio_format": {
+          "native_format": "fltp",
+          "native_dtype": "<f4",
+          "native_planar": true,
+          "layout": "stereo",
+          "channel_order": [
+            "FL",
+            "FR"
+          ],
+          "rate": 32000,
+          "canonical_layout": "sample-major interleaved",
+          "canonical_dtype": "<f4"
+        },
+        "video_frames": 73,
+        "audio_samples": 97334,
+        "full_demux_eof": true,
+        "input_unchanged": true
+      },
+      "history_sha256": "2c814dfbe8e2345006e34d6ba6dc6170a278f0162495ac10b5e54d9ce5e2dbef",
+      "timing_sha256": "d35b081ee96c35a41f6a58f8d404b3c1d1f4e3d1c1a7707a12dd164e14940715"
+    },
+    {
+      "recipe": "turbo-native-4",
+      "source_result_sha256": "f54da62adad357009b1a2705b3360d164fd039846eb2b14ccb451336d0eafeb0",
+      "source_control_sha256": "ae170d5b709834dc9acbb40c72c1039a6100d4aea5769e78ad7bf72638c6ecd9",
+      "artifact": {
+        "relative_to_run": "output\\novel-dog\\turbo-native-4_00001_.mp4",
+        "bytes": 676858,
+        "sha256": "0850e3630bb8d6eab276222c22bce8ab464fcc1a1162aba5ea3cffb858f7c9c4"
+      },
+      "native_video_request_seconds": 26.505,
+      "sampler_observed_wall_seconds": 23.7895858,
+      "decoded": {
+        "source_sha256": "0850e3630bb8d6eab276222c22bce8ab464fcc1a1162aba5ea3cffb858f7c9c4",
+        "rgb_sha256": "d6a54e521ac4d906195337b3c1db2bf8977477f52c3644b5b2c6a7e5cd357971",
+        "video_timeline_sha256": "197946269366394c46c284a4cda1f988d9dc0b6903d70765f6f8b0e2c895f55b",
+        "pcm_sha256": "44746662c8bc4e083aa1a49d15393c0bb819820fe8a1c06136791304c7e4ebe2",
+        "audio_timeline_sha256": "eb2173ad849abcde32f4fafe998528685c2b7839854bc3a5b47fee0616df528b",
+        "audio_format": {
+          "native_format": "fltp",
+          "native_dtype": "<f4",
+          "native_planar": true,
+          "layout": "stereo",
+          "channel_order": [
+            "FL",
+            "FR"
+          ],
+          "rate": 32000,
+          "canonical_layout": "sample-major interleaved",
+          "canonical_dtype": "<f4"
+        },
+        "video_frames": 73,
+        "audio_samples": 97334,
+        "full_demux_eof": true,
+        "input_unchanged": true
+      },
+      "history_sha256": "b9ffa2e398c41e6595aaf0eb80786c78ab74fab84e1ee9909c3a8f674b805763",
+      "timing_sha256": "23f4e2219a96330ee06fb80a28dd85b8ece91b8a907ff6627826827ef003c187"
+    },
+    {
+      "recipe": "int8-bypass-4",
+      "source_result_sha256": "ac42010416dd51fb35d1cfbefbace2bdb0551ce2ef2f51cc9fe9c9117d23cfad",
+      "source_control_sha256": "950dbd7e004c74a428a227c1a66b395613b5cf60f8d1a42b345dc21854d91b3a",
+      "artifact": {
+        "relative_to_run": "output\\novel-dog\\turbo-native-4_00001_.mp4",
+        "bytes": 710613,
+        "sha256": "d85427732ea9e7aeb47b6f66cbf9c06d7a3b2c174b774ef0688e19315401efb3"
+      },
+      "native_video_request_seconds": 24.662,
+      "sampler_observed_wall_seconds": 21.9396654,
+      "decoded": {
+        "source_sha256": "d85427732ea9e7aeb47b6f66cbf9c06d7a3b2c174b774ef0688e19315401efb3",
+        "rgb_sha256": "bc5ea717ff086089bdbc114f9f376203ffdf1de43d0f4f023bc5be6e57ee2873",
+        "video_timeline_sha256": "197946269366394c46c284a4cda1f988d9dc0b6903d70765f6f8b0e2c895f55b",
+        "pcm_sha256": "9b145fca54787e515b06ccd1a2e733e0583f02a6a966c16e9603050e4d1bf878",
+        "audio_timeline_sha256": "eb2173ad849abcde32f4fafe998528685c2b7839854bc3a5b47fee0616df528b",
+        "audio_format": {
+          "native_format": "fltp",
+          "native_dtype": "<f4",
+          "native_planar": true,
+          "layout": "stereo",
+          "channel_order": [
+            "FL",
+            "FR"
+          ],
+          "rate": 32000,
+          "canonical_layout": "sample-major interleaved",
+          "canonical_dtype": "<f4"
+        },
+        "video_frames": 73,
+        "audio_samples": 97334,
+        "full_demux_eof": true,
+        "input_unchanged": true
+      },
+      "history_sha256": "199bd65d2898a95b25d0783431743f5588946253d6dd9f718b12c22d06a03ff5",
+      "timing_sha256": "cf3d35b9b6bf6502f006e63f912b8c85d047ea9ce7d4c80c3ad42d4cfb2b7999"
+    }
+  ],
+  "artifacts": [
+    {
+      "file": "contact.png",
+      "bytes": 2188628,
+      "sha256": "00a5fef86187b3f241847d07ea98089d0b4ca561ffc0e776f376fa601331c897"
+    },
+    {
+      "file": "int8-bypass-4.mp4",
+      "bytes": 710613,
+      "sha256": "d85427732ea9e7aeb47b6f66cbf9c06d7a3b2c174b774ef0688e19315401efb3"
+    },
+    {
+      "file": "original-50.mp4",
+      "bytes": 549289,
+      "sha256": "f43768114e3622d5dfa22885a05d7cbe42f6857488698d0100a110f9699043ac"
+    },
+    {
+      "file": "review.html",
+      "bytes": 2561,
+      "sha256": "a851f6d6f7271887ab0553dea5d2aaa8cf475adbc24db8ac02c3987f6b9e8d4e"
+    },
+    {
+      "file": "turbo-native-4.mp4",
+      "bytes": 676858,
+      "sha256": "0850e3630bb8d6eab276222c22bce8ab464fcc1a1162aba5ea3cffb858f7c9c4"
+    }
+  ],
+  "rgb_pcm_exact_required": false,
+  "structure_comparisons": [
+    {
+      "recipe": "turbo-native-4",
+      "checks": {
+        "video_timeline_sha256": true,
+        "audio_timeline_sha256": true,
+        "audio_format": true,
+        "video_frames": true,
+        "audio_samples": true
+      }
+    },
+    {
+      "recipe": "int8-bypass-4",
+      "checks": {
+        "video_timeline_sha256": true,
+        "audio_timeline_sha256": true,
+        "audio_format": true,
+        "video_frames": true,
+        "audio_samples": true
+      }
+    }
+  ],
+  "scope": "One actual native bypass candidate + two existing same-dog references. Native bypass arithmetic differs from merge/requant; no cross-algorithm RGB/PCM exact gate. Full structure only; perceptual/performance INCONCLUSIVE.",
+  "required_visual_review": [
+    "visible jump over log",
+    "dog anatomy/identity",
+    "occlusion persistence and reappearance",
+    "continuous side-view",
+    "flicker and texture",
+    "natural grass/footstep audio"
+  ],
+  "elapsed_seconds": 0.7495334999985062,
+  "peak_own_rss_bytes": 66531328,
+  "torch_imported": false,
+  "output_bytes": 4127949
+}

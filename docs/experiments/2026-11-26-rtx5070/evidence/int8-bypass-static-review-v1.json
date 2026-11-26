@@ -1,0 +1,52 @@
+{
+  "schema": "h3-int8-bypass-independent-static-review/v1",
+  "claim": "INCONCLUSIVE",
+  "quality_verdict": "INCONCLUSIVE",
+  "performance_verdict": "INCONCLUSIVE",
+  "method": "Direct visual inspection of the existing three-column contact sheet only, 6 matching frame positions per recipe. No new decoding, full video playback or audio listening.",
+  "frame_indices": [
+    0,
+    14,
+    29,
+    43,
+    58,
+    72
+  ],
+  "columns": [
+    "Original H3 INT8 Euler50",
+    "Original H3 INT8 Turbo4 native merge",
+    "Original H3 INT8 Turbo4 native LoRA bypass"
+  ],
+  "source_contact_sha256": "00a5fef86187b3f241847d07ea98089d0b4ca561ffc0e776f376fa601331c897",
+  "source_media_result_sha256": "2b3b9fc46c2e66c710a2f1fc7d846ef80ab39d97944e9b78dcf4348fd402ff34",
+  "source_progress_sha256": "b56795ca7b07139238357b41f82a260e1cf66695372a7f30d18c3fd765446a36",
+  "progress_independent_checks": {
+    "all_listed_node_times_and_cache_flags_match": true,
+    "asset_hash_and_service_schema_post_cleanup_durations_match_events": true,
+    "native_counter_counts_match_actual_receipt": true,
+    "no_personal_paths_or_credentials_found": true
+  },
+  "observations": [
+    {
+      "dimension": "subject_and_action",
+      "finding": "The golden retriever and left-to-right log crossing remain recognizable in the six bypass frames. No obvious whole-subject collapse in these samples."
+    },
+    {
+      "dimension": "fur_and_shape",
+      "finding": "Bypass retains visible fur texture and recognizable body outline in these frames. This does not establish equal fine-detail quality or consistent anatomy between frames."
+    },
+    {
+      "dimension": "framing",
+      "finding": "The bypass dog is larger/closer than both references. Its muzzle is near the right edge at frame14; at frame58 the face meets/is clipped by the right edge. Frame72 also has significant right-edge head cropping and lower-frame body/limb cropping. This is a concrete composition difference, not quality equivalence."
+    },
+    {
+      "dimension": "occlusion",
+      "finding": "A foreground tree overlaps the bypass face at frame29 and the body at frame43; those stills preserve recognizable dog/tree/log separation. Flicker and reappearance continuity cannot be judged from six frames."
+    },
+    {
+      "dimension": "timing_and_audio",
+      "finding": "Different poses and obstacle positions are visible at matched frame times. Full motion smoothness, jumping consistency and generated-audio quality were not assessed."
+    }
+  ],
+  "recommendation": "Retain as a candidate with an observed small wall-time reduction and framing differences. Do not adopt as quality-equivalent without full motion/audio review; no repeat-run performance claim."
+}

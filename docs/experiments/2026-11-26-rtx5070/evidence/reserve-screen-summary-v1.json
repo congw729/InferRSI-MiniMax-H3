@@ -1,0 +1,82 @@
+{
+  "schema": "h3-reserve-screen-summary/v1",
+  "claim": "INCONCLUSIVE",
+  "performance_verdict": "INCONCLUSIVE",
+  "quality_verdict": "INCONCLUSIVE",
+  "decision": "KEEP_RESERVE_3_GIB; no clear speed improvement in this ordered screen",
+  "case": "novel-dog-log-occlusion",
+  "fixed": {
+    "steps": 4,
+    "width": 384,
+    "height": 256,
+    "frames": 73,
+    "fps": 24,
+    "seed": 424242,
+    "model": "full original H3 INT8 ConvRot + Turbo v4 step600 EMA",
+    "video_vae": "original 36-layer INT8 ConvRot",
+    "conditioning": "shared pre-encoded real text condition; TE excluded",
+    "headroom_gb": 1,
+    "disable_pinned_memory": true,
+    "async_offload": false
+  },
+  "historical_IO": {
+    "reserve_gb": 3,
+    "native_seconds": 26.368,
+    "sampler_seconds": 23.7316826
+  },
+  "B2": {
+    "native_prompt_wall_seconds": 26.456,
+    "sampler_observed_wall_seconds": 23.8185521,
+    "controller_elapsed_seconds": 63.312721199996304,
+    "outer_wrapper_seconds": 63.79090120003093,
+    "cleanup_verified": true,
+    "reserve_vram_gb": 2.0
+  },
+  "A2": {
+    "native_prompt_wall_seconds": 26.594,
+    "sampler_observed_wall_seconds": 23.9561976,
+    "controller_elapsed_seconds": 63.175682300003245,
+    "outer_wrapper_seconds": 63.72739840002032,
+    "cleanup_verified": true,
+    "reserve_vram_gb": 3.0
+  },
+  "resources": {
+    "B2": {
+      "peak_owned_rss_sum_bytes": 2934329344,
+      "peak_owned_private_sum_bytes": 13286612992
+    },
+    "A2": {
+      "peak_owned_rss_sum_bytes": 2866356224,
+      "peak_owned_private_sum_bytes": 13219463168
+    }
+  },
+  "media": {
+    "sha256": "b91c02cbf51f7e9939bb36c0869ba1bd8b227bf9b76cb2c737f2413b7981d2e2",
+    "full_fields_exact": 21,
+    "mp4_exact_pairs": 3,
+    "structure_scope": "73 full RGB frames,97334 stereo PCM samples and all timestamps/formats",
+    "elapsed_seconds": 0.43061019998276606,
+    "own_rss_peak_bytes": 53239808,
+    "torch_imported": false
+  },
+  "source_sha256": {
+    "B2_analysis": "cd3012660fd06500df696e443d0883a0bd0df9cd9521db5799d9103001995925",
+    "A2_analysis": "699399b13fa4ac8030d05dae7cdf717257bd078b7e4ad6163cfe4d07ead03914"
+  },
+  "caveats": [
+    "Single ordered screen, no statistical or service gain claim.",
+    "A2 sampled interior is about 0.988s longer than B2; raw integrated-byte difference is not a causal reserve saving.",
+    "Whole E physical counter is shared; owned process logical IO is different; cannot add.",
+    "PDH read percentage is clamped100; no precise SSD saturation claim.",
+    "No actual VBAR residency readout: cannot claim reserve2 added1GiB."
+  ],
+  "retained_failure": {
+    "path_relative_to_iteration": "results/novel-dog-reserve-v1/media-executor-v1/launcher-failure-v1.json",
+    "model_dispatches": 0,
+    "reason": "Caller pre-created latest InferRSI trial directory; fixed caller only and used new trial directory."
+  },
+  "owned_jobs_clean": true,
+  "generated_clips_total_including_prior_failed_batches": 22,
+  "protocol_success_requests_in_current_count_scope": 17,
+  "next": "One native INT8 LoRA-bypass candidate if resources and actual quota allow; no second reset."
+}

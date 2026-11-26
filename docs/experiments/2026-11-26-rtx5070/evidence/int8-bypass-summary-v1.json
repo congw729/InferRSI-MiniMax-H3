@@ -1,0 +1,55 @@
+{
+  "schema": "h3-native-int8-bypass-summary/v1",
+  "status": "completed",
+  "quality_verdict": "INCONCLUSIVE",
+  "performance_verdict": "INCONCLUSIVE",
+  "scope": "One same-dog video-only request, single hardware/software configuration, shared real text conditioning; not service benchmark.",
+  "progress_sha256": "b56795ca7b07139238357b41f82a260e1cf66695372a7f30d18c3fd765446a36",
+  "native_seconds": 24.662,
+  "sampler_observed_seconds": 21.9396654,
+  "controller_seconds": 55.58572410000488,
+  "same_case_merge_observations_seconds": [
+    26.505,
+    26.368,
+    26.456,
+    26.594
+  ],
+  "other_same_case_recipe_observations_seconds": {
+    "Original50": 231.921,
+    "Turbo3": 21.152,
+    "Trim8": 9.516
+  },
+  "structural_media": {
+    "sha256": "2b3b9fc46c2e66c710a2f1fc7d846ef80ab39d97944e9b78dcf4348fd402ff34",
+    "schema": "h3-int8-bypass-media-review/v1",
+    "status": "structure_complete_review_pending",
+    "expected_frames": 73,
+    "expected_audio_samples": 97334,
+    "quality_is_not_implied": true
+  },
+  "static_review": {
+    "sha256": "b0fc1e6ab023086ee5256b974a1581a7f2fec9ff4f02d517099cf6210d7ca61a",
+    "frames_reviewed": 6,
+    "full_motion_viewed": false,
+    "audio_listened": false,
+    "observation": "Recognizable dog and fur; closer composition, head/right border clipping in sampled late frames. No quality equivalence claim."
+  },
+  "route_review_sha256": "c224475baa338addd08ee030ff583cc1d2f62ffe9d8789aaac589adea8f57ebe",
+  "contact": {
+    "filename": "int8-bypass-contact-v1.png",
+    "bytes": 2188628,
+    "sha256": "00a5fef86187b3f241847d07ea98089d0b4ca561ffc0e776f376fa601331c897"
+  },
+  "decision": "Retain as speed/quality candidate, do not replace stable Turbo4 default based on one case.",
+  "next": "Same-dog full50 NVFP4 + native bypass as a separately frozen candidate, reusing downloaded weights and requiring actual new backend evidence. Do not use old bounce40.601s as same-case baseline.",
+  "limits": [
+    "No fresh TE in per-video elapsed; same condition reused.",
+    "No disk IO observer in bypass trial; do not claim IO reduction.",
+    "Native request change is separate from asset SHA and service startup; controller protocols differ from IO runs.",
+    "Full model/quality/service claims remain INCONCLUSIVE."
+  ],
+  "generated_clips_current_iteration_including_failed_batches": 23,
+  "protocol_success_requests_current_scope": 18,
+  "reset_card_used_count": 1,
+  "stop_remaining_percent": 50
+}

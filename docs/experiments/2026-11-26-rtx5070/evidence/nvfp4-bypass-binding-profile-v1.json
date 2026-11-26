@@ -1,0 +1,53 @@
+{
+  "schema": "h3-nvfp4-bypass-binding-profile/v1",
+  "id": "turbo-native-nvfp4-bypass-4",
+  "not_executable": true,
+  "dispatch_ready": false,
+  "execution_enabled": false,
+  "scope": "metadata-only future candidate; no runner or composed observer exists",
+  "model": "Full original-shape H3 FL2VA mixed NVFP4 plus FP8, native Turbo LoRA bypass",
+  "graph": {
+    "file": "graph.json",
+    "bytes": 3495,
+    "sha256": "eba7918e4ff4f10a381615190d4496bf348cd111b611fd6a2229fd93376fa09e"
+  },
+  "assets": {
+    "file": "assets.json",
+    "bytes": 4403,
+    "sha256": "d0f7aef54a5ec3999c1e28e79b883f4f46f6c5d48ee30d31a12643a75316a46e"
+  },
+  "conditioning": {
+    "file": "conditioning.json",
+    "bytes": 2317,
+    "sha256": "f57dc9d61245d11c38b7761919c5e984539dc9f9649213b418f4374cef97f352"
+  },
+  "enable_evidence": {
+    "file": "enable-evidence.json",
+    "bytes": 1993,
+    "sha256": "41eefd7e0a69d321a4c6b3ef994651c181580e93228679b0268b163eaa089cc0"
+  },
+  "resource_gates": {
+    "relative_to_notes": "iterations/2026-11-26-fresh-prompt-turbo/agents/int8-bypass-prep/RESOURCE-GATES-v1.json",
+    "bytes": 855,
+    "sha256": "1c7dbf1bca59d041dc2de5cf0cad4f0565a043e6596d7515c3cb056bc0e1622f"
+  },
+  "baseline_graph": {
+    "relative_to_notes": "iterations/2026-11-26-fresh-prompt-turbo/agents/int8-bypass-prep/ready/turbo-native-4.graph.json",
+    "bytes": 3319,
+    "sha256": "41775d634e694b477f38db0fc98770b32c19ca17eb0195652be134bce6f704bc"
+  },
+  "root_glossary": {
+    "relative_to_notes": "iterations/2026-11-26-fresh-prompt-turbo/plan/NVFP4-BYPASS-ROOT-GLOSSARY-v1.json",
+    "bytes": 1134,
+    "sha256": "a26c033fb4da97b2bfb4c87a097dbcc155101dda27f433f210f6568e8ccb3357"
+  },
+  "remaining": [
+    "New runtime/source/API/backend verification",
+    "Bounded observer composition with fresh actual counters",
+    "New singlePOST outer and actual quota/resource admission",
+    "Actual media/quality/performance evidence"
+  ],
+  "quality": "INCONCLUSIVE",
+  "performance": "INCONCLUSIVE",
+  "runtime_observed": false
+}
