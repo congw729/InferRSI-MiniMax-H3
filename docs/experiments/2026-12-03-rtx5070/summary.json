@@ -1,0 +1,84 @@
+{
+  "schema": "h3-public-history-summary/v1",
+  "published_on": "2026-12-03",
+  "verdict": "INCONCLUSIVE",
+  "host": {
+    "os": "Windows",
+    "gpu": "RTX 5070 12 GB",
+    "ram_gib": 32
+  },
+  "historical_nvfp4": {
+    "date": "2026-12-02",
+    "observations": 1,
+    "dit": "full-shape mixed NVFP4",
+    "adaptation": "Turbo v4 step600 EMA bypass",
+    "lora_strength": 1.0,
+    "steps": 4,
+    "sampler": "euler",
+    "scheduler": "simple",
+    "shift_video": 12,
+    "shift_audio": 3,
+    "seed": 424242,
+    "width": 384,
+    "height": 256,
+    "frames": 73,
+    "fps": 24,
+    "audio": {
+      "present": true,
+      "sample_rate": 32000,
+      "channels": 2
+    },
+    "text_conditioning": "reused; encoding excluded from every reported interval",
+    "seconds": {
+      "native_request": 15.795,
+      "sampling_node": 12.892,
+      "video_decode_node": 1.381,
+      "audio_decode_node": 0.509,
+      "controller": 49.997,
+      "outer": 50.125
+    },
+    "intervals_overlap": true,
+    "cuda_scaled_nvfp4_calls": 800,
+    "lora_hooks": 259,
+    "new_media_published": false
+  },
+  "historical_int8": {
+    "native_request_seconds": 24.662,
+    "controller_seconds": 55.586,
+    "contemporaneous_pair": false
+  },
+  "cpu_preflight": {
+    "date": "2026-12-03",
+    "gpu_dispatches": 0,
+    "check_groups": 6,
+    "selected_dependency_checks": 447,
+    "new_backend_or_performance_evidence": false,
+    "fixed_shape_start_free_vram_mib": 11264
+  },
+  "publication_validation": {
+    "gpu_dispatches": 0,
+    "new_model_downloads": 0,
+    "live_doctor_run": false,
+    "live_generation_run": false,
+    "offline_quickstart_tests_passed": 16,
+    "cli_help_passed": true,
+    "existing_public_sample_cpu_decode_passed": true,
+    "existing_public_sample_hash_verified": true,
+    "local_file_links_passed": true,
+    "new_media_uploaded": false
+  },
+  "existing_public_sample": {
+    "path": "../../assets/showcase/2026-11-26/int8-bypass-4.mp4",
+    "sha256": "d85427732ea9e7aeb47b6f66cbf9c06d7a3b2c174b774ef0688e19315401efb3",
+    "precision": "INT8",
+    "not_nvfp4_output": true
+  },
+  "limits": [
+    "historical non-paired observations",
+    "reused text conditioning",
+    "no same-quality speedup claim",
+    "not real time",
+    "CPU checks are not hardware acceptance",
+    "no independent reproduction of Turbo4 from this summary"
+  ]
+}

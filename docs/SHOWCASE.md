@@ -1,5 +1,7 @@
 # Recorded video comparisons
 
+**Latest status:** [December 2 NVFP4 Turbo4 historical run and December 3 CPU-only A/B preflight](experiments/2026-12-03-rtx5070/README.md). No new paired GPU result or media is published by that update.
+
 **Newer comparison:** [2026-11-26 dog scene: Original50, Turbo4/3, native bypass and Trim8](experiments/2026-11-26-rtx5070/README.md), with original clips, stage timings and memory records. The sections below retain the earlier experiments.
 
 These are historical local experiments from 2026-10-31, republished on 2026-11-09. The existing comparison videos were reused; no model was rerun for this page. The only maintained, bundled quick-start preset is Trim 8-step. The other rows illustrate research configurations, not additional supported quick-start presets.
